@@ -1,0 +1,1001 @@
+order_date,order_time,branch,order_type,payment_method,meal_category,staff_name,customer_type,feedback_rating,total_amount,quantity,discount_percent
+2023-11-24,15:15,Quezon City,Takeout,Cash,Snacks,Hana Garcia,Regular,Good,986.39,8,0
+2023-02-27,17:15,Mandaluyong,Delivery,Cash,Breakfast,Ana Reyes,VIP,Excellent,2380.73,3,0
+2023-01-13,21:30,Alabang,Delivery,Credit Card,Lunch,Ana Reyes,VIP,Average,1851.43,8,0
+2023-05-21,20:15,BGC,Delivery,Credit Card,Breakfast,Diana Lim,New,Average,1528.75,5,0
+2023-05-06,08:00,Quezon City,Takeout,Credit Card,Lunch,Joy Villanueva,Regular,Good,457.57,1,0
+2023-04-25,09:30,Pasig,Delivery,Cash,Lunch,Joy Villanueva,Regular,Average,457.51,7,0
+2023-03-13,16:30,Quezon City,Delivery,Debit Card,Breakfast,Faye Mendoza,New,Good,220.56,5,10
+2023-02-22,14:00,Mandaluyong,Takeout,Credit Card,Dinner,Ivan Ramos,VIP,Average,2176.15,6,15
+2023-12-13,14:30,Makati,Dine-In,GCash,Breakfast,Ana Reyes,Regular,Good,1534.7,6,20
+2023-10-07,18:45,Quezon City,Dine-In,Credit Card,Drinks,Gab Flores,VIP,Good,1793.54,8,0
+2023-02-14,11:45,Pasig,Takeout,Maya,Drinks,Joy Villanueva,VIP,Poor,129.81,9,0
+2023-10-30,14:00,BGC,Delivery,Credit Card,Dinner,Eli Torres,New,Good,2427.18,2,0
+2023-08-05,16:00,Ortigas,Takeout,Cash,Lunch,Hana Garcia,New,Excellent,2094.51,9,0
+2023-01-17,21:45,Makati,Dine-In,Credit Card,Dinner,Gab Flores,VIP,Good,593.86,9,10
+2023-01-16,18:30,BGC,Dine-In,Maya,Drinks,Diana Lim,Regular,Good,520.02,7,0
+2023-02-17,16:30,Quezon City,Takeout,GCash,Dinner,Diana Lim,Regular,Excellent,523.84,1,5
+2023-04-22,07:00,Mandaluyong,Takeout,Debit Card,Breakfast,Faye Mendoza,New,Poor,816.27,7,5
+2023-04-30,10:00,Alabang,Dine-In,Credit Card,Dinner,Faye Mendoza,VIP,Excellent,1349.91,5,15
+2023-09-16,19:30,Mandaluyong,Takeout,Maya,Lunch,Ivan Ramos,Regular,Excellent,1125.31,6,0
+2023-11-05,16:00,Pasig,Dine-In,Maya,Breakfast,Eli Torres,Regular,Poor,784.77,7,0
+2023-01-14,19:15,Mandaluyong,Takeout,GCash,Snacks,Hana Garcia,New,Good,1560.68,5,0
+2023-10-15,14:45,Makati,Takeout,Cash,Drinks,Eli Torres,VIP,Excellent,417.58,7,15
+2023-04-12,21:30,Mandaluyong,Takeout,Credit Card,Drinks,Ben Santos,Regular,Good,786.99,9,5
+2023-11-29,09:45,Pasig,Dine-In,Maya,Dinner,Faye Mendoza,New,Good,966.6,3,0
+2023-12-26,17:45,Ortigas,Takeout,GCash,Breakfast,Ivan Ramos,Regular,Excellent,1183.69,8,15
+2023-10-07,08:45,Quezon City,Dine-In,Debit Card,Snacks,Carlo Cruz,Regular,Poor,1980.13,2,15
+2023-08-03,12:45,Alabang,Dine-In,Maya,Breakfast,Ana Reyes,Regular,Good,563.21,7,0
+2023-04-23,12:30,Quezon City,Takeout,GCash,Drinks,Ana Reyes,New,Good,1324.45,2,0
+2023-08-18,17:00,Mandaluyong,Takeout,Cash,Breakfast,Carlo Cruz,VIP,Good,1513.64,4,10
+2023-10-29,20:15,BGC,Dine-In,Cash,Snacks,Joy Villanueva,New,Good,192.41,7,0
+2023-05-23,12:45,Quezon City,Dine-In,Maya,Dinner,Eli Torres,VIP,Excellent,1550.26,3,5
+2023-01-04,18:45,Ortigas,Delivery,Maya,Lunch,Carlo Cruz,Regular,Excellent,492.67,2,0
+2023-03-23,11:45,Mandaluyong,Dine-In,Credit Card,Breakfast,Ivan Ramos,VIP,Good,237.42,7,0
+2023-12-24,20:00,Alabang,Delivery,GCash,Lunch,Hana Garcia,Regular,Average,2376.3,1,20
+2023-08-05,14:00,Pasig,Delivery,Maya,Drinks,Carlo Cruz,Regular,Excellent,2416.83,8,20
+2023-06-24,12:30,Ortigas,Delivery,Credit Card,Dinner,Ivan Ramos,New,Good,2036.32,3,15
+2023-05-23,12:00,Mandaluyong,Takeout,Credit Card,Dinner,Faye Mendoza,Regular,Average,817.17,2,0
+2023-03-21,19:45,Ortigas,Takeout,Maya,Breakfast,Gab Flores,New,Excellent,316.37,3,10
+2023-04-21,20:00,Quezon City,Dine-In,Cash,Dinner,Diana Lim,VIP,Excellent,1735.84,5,0
+2023-06-22,17:45,Alabang,Delivery,GCash,Breakfast,Diana Lim,VIP,Excellent,1145.17,8,5
+2023-02-22,13:00,Pasig,Takeout,GCash,Breakfast,Ben Santos,Regular,Good,375.33,7,20
+2023-02-17,10:30,Mandaluyong,Takeout,Cash,Lunch,Eli Torres,New,Excellent,1278.33,7,10
+2023-07-14,16:45,Makati,Takeout,Maya,Dinner,Hana Garcia,Regular,Good,163.22,7,5
+2023-02-19,17:45,Pasig,Takeout,GCash,Breakfast,Gab Flores,New,Good,2280.56,8,5
+2023-07-03,19:00,Makati,Takeout,Maya,Lunch,Gab Flores,New,Good,706.25,1,0
+2023-06-26,10:30,Ortigas,Delivery,Maya,Snacks,Faye Mendoza,New,Excellent,1683.3,4,15
+2023-11-06,15:15,BGC,Delivery,Credit Card,Lunch,Carlo Cruz,VIP,Good,834.34,6,0
+2023-05-16,21:30,Pasig,Delivery,Cash,Lunch,Eli Torres,New,Average,1338.56,9,0
+2023-01-23,14:45,Ortigas,Delivery,Maya,Breakfast,Ana Reyes,VIP,Poor,1403.04,2,10
+2023-08-24,08:00,Makati,Dine-In,Debit Card,Drinks,Gab Flores,New,Average,527.35,1,15
+2023-10-02,17:15,Quezon City,Delivery,Cash,Drinks,Ivan Ramos,VIP,Good,2426.39,2,10
+2023-03-05,18:15,Quezon City,Takeout,GCash,Drinks,Ana Reyes,VIP,Good,1955.82,7,15
+2023-07-13,11:00,BGC,Delivery,Credit Card,Lunch,Ben Santos,VIP,Excellent,2353.59,3,20
+2023-02-10,15:45,Pasig,Dine-In,GCash,Breakfast,Carlo Cruz,Regular,Excellent,2245.48,2,10
+2023-10-10,08:15,Pasig,Takeout,GCash,Dinner,Carlo Cruz,New,Excellent,1526.92,7,0
+2023-05-31,20:00,Pasig,Delivery,Cash,Lunch,Hana Garcia,Regular,Good,2310.94,2,15
+2023-11-18,14:00,Ortigas,Delivery,GCash,Lunch,Gab Flores,New,Excellent,294.15,3,15
+2023-11-13,17:15,Alabang,Delivery,Maya,Breakfast,Faye Mendoza,New,Excellent,554.28,7,5
+2023-07-05,14:30,Alabang,Takeout,GCash,Snacks,Joy Villanueva,Regular,Poor,189.45,4,5
+2023-10-23,15:30,BGC,Takeout,Credit Card,Lunch,Joy Villanueva,VIP,Excellent,867.3,1,0
+2023-04-09,13:45,Pasig,Dine-In,Credit Card,Snacks,Diana Lim,New,Excellent,1020.6,5,10
+2023-12-27,14:15,Ortigas,Takeout,Debit Card,Snacks,Ivan Ramos,VIP,Excellent,736.66,9,5
+2023-02-05,14:15,Quezon City,Takeout,Credit Card,Drinks,Ana Reyes,Regular,Good,2085.54,8,0
+2023-01-24,13:15,Makati,Delivery,GCash,Breakfast,Ben Santos,VIP,Good,943.34,9,20
+2023-12-05,21:15,Ortigas,Takeout,Credit Card,Snacks,Diana Lim,New,Excellent,759.86,9,20
+2023-04-27,20:00,Alabang,Delivery,Cash,Breakfast,Carlo Cruz,New,Good,1393.32,7,5
+2023-05-29,11:45,Alabang,Delivery,Credit Card,Drinks,Ana Reyes,New,Average,421.04,4,10
+2023-02-10,12:30,Quezon City,Takeout,Maya,Breakfast,Eli Torres,Regular,Average,2021.32,5,15
+2023-04-30,20:00,Quezon City,Dine-In,Cash,Lunch,Gab Flores,New,Poor,260.41,1,0
+2023-02-21,11:30,Makati,Dine-In,Debit Card,Snacks,Ben Santos,Regular,Average,2468.27,1,10
+2023-07-14,20:45,Quezon City,Takeout,Maya,Breakfast,Eli Torres,VIP,Good,1948.83,3,0
+2023-05-23,20:15,BGC,Dine-In,GCash,Dinner,Faye Mendoza,New,Excellent,560.89,8,20
+2023-08-21,14:45,Makati,Delivery,GCash,Breakfast,Gab Flores,New,Excellent,93.36,2,5
+2023-11-22,12:30,Quezon City,Delivery,GCash,Snacks,Ana Reyes,New,Excellent,2053.42,4,5
+2023-07-06,15:45,Mandaluyong,Takeout,Maya,Drinks,Gab Flores,VIP,Good,1790.59,2,15
+2023-03-25,14:30,Ortigas,Dine-In,Maya,Drinks,Diana Lim,New,Average,1844.2,5,0
+2023-07-09,20:15,Quezon City,Dine-In,Maya,Snacks,Hana Garcia,Regular,Good,1946.47,9,15
+2023-07-01,18:15,BGC,Delivery,Cash,Lunch,Diana Lim,VIP,Excellent,259.19,1,0
+2023-04-18,16:45,Pasig,Takeout,Cash,Lunch,Faye Mendoza,VIP,Good,947.49,5,0
+2023-12-10,10:45,Quezon City,Dine-In,GCash,Drinks,Ivan Ramos,VIP,Poor,360.4,9,20
+2023-05-17,07:30,Alabang,Takeout,Credit Card,Drinks,Eli Torres,VIP,Good,2168.71,1,5
+2023-12-26,18:45,Alabang,Dine-In,GCash,Snacks,Diana Lim,VIP,Average,1588.38,9,5
+2023-12-16,18:45,Alabang,Delivery,Debit Card,Lunch,Hana Garcia,Regular,Average,880.77,8,0
+2023-11-28,13:15,Pasig,Delivery,Cash,Drinks,Ivan Ramos,VIP,Poor,233.81,4,0
+2023-02-06,14:00,Alabang,Takeout,Maya,Lunch,Diana Lim,New,Average,832.58,5,20
+2023-11-08,09:30,Mandaluyong,Delivery,Cash,Drinks,Carlo Cruz,VIP,Good,866.94,5,15
+2023-11-22,20:00,Quezon City,Dine-In,Maya,Breakfast,Hana Garcia,VIP,Excellent,1845.65,6,0
+2023-03-29,20:45,Alabang,Delivery,Debit Card,Dinner,Eli Torres,VIP,Excellent,1622.89,7,15
+2023-10-01,08:45,Makati,Takeout,Debit Card,Breakfast,Ben Santos,VIP,Good,2227.05,8,10
+2023-05-06,07:15,Pasig,Takeout,Cash,Drinks,Joy Villanueva,VIP,Excellent,1222.76,8,5
+2023-03-25,13:15,Mandaluyong,Takeout,Maya,Dinner,Ivan Ramos,Regular,Poor,369.42,2,15
+2023-08-25,08:45,Makati,Dine-In,Debit Card,Dinner,Carlo Cruz,Regular,Excellent,1806.05,9,0
+2023-07-14,19:30,Makati,Dine-In,GCash,Drinks,Ben Santos,VIP,Average,1921.1,7,15
+2023-05-19,12:45,Makati,Dine-In,GCash,Drinks,Ana Reyes,Regular,Excellent,1438.29,4,10
+2023-11-24,17:00,Makati,Dine-In,Maya,Lunch,Hana Garcia,New,Excellent,1945.74,4,20
+2023-12-19,20:30,Quezon City,Dine-In,Cash,Drinks,Carlo Cruz,VIP,Poor,1274.99,8,5
+2023-10-13,20:45,Alabang,Delivery,Debit Card,Snacks,Gab Flores,New,Excellent,1345.01,4,0
+2023-04-23,12:45,Ortigas,Dine-In,Cash,Drinks,Ana Reyes,New,Excellent,1114.65,6,10
+2023-12-17,20:00,Quezon City,Dine-In,GCash,Snacks,Ana Reyes,VIP,Excellent,141.51,5,5
+2023-06-16,16:00,Quezon City,Delivery,Debit Card,Drinks,Ivan Ramos,New,Good,341.1,3,15
+2023-01-29,10:30,Mandaluyong,Dine-In,Cash,Lunch,Hana Garcia,New,Excellent,156.06,2,20
+2023-04-28,10:00,Mandaluyong,Takeout,Credit Card,Snacks,Carlo Cruz,New,Good,1620.11,9,0
+2023-01-17,13:00,Alabang,Dine-In,Maya,Breakfast,Faye Mendoza,VIP,Good,840.74,9,20
+2023-06-11,19:00,Ortigas,Dine-In,Maya,Snacks,Carlo Cruz,VIP,Good,1310.74,1,0
+2023-07-25,14:15,Mandaluyong,Takeout,Credit Card,Lunch,Diana Lim,New,Good,2276.31,3,0
+2023-05-18,18:30,Alabang,Takeout,GCash,Snacks,Ana Reyes,VIP,Good,683.29,8,20
+2023-02-03,21:00,Alabang,Takeout,Debit Card,Drinks,Eli Torres,VIP,Excellent,1073.13,6,5
+2023-04-19,07:30,BGC,Takeout,Maya,Drinks,Ana Reyes,New,Average,1908.43,5,0
+2023-10-18,19:00,Ortigas,Dine-In,Credit Card,Lunch,Ana Reyes,VIP,Excellent,633.69,5,0
+2023-06-11,11:30,Mandaluyong,Takeout,Credit Card,Dinner,Joy Villanueva,Regular,Good,266.29,6,5
+2023-04-19,12:45,Ortigas,Takeout,GCash,Drinks,Gab Flores,VIP,Good,781.2,7,0
+2023-12-02,09:15,Quezon City,Delivery,GCash,Breakfast,Faye Mendoza,Regular,Average,470.16,1,20
+2023-09-13,15:45,Quezon City,Takeout,Cash,Lunch,Ben Santos,New,Good,2329.87,9,0
+2023-07-22,16:15,Ortigas,Takeout,Maya,Snacks,Ben Santos,VIP,Excellent,2035.65,3,0
+2023-11-26,09:15,BGC,Delivery,Cash,Snacks,Gab Flores,New,Good,1612.84,4,5
+2023-08-23,08:45,BGC,Delivery,Credit Card,Breakfast,Ana Reyes,New,Good,2188.93,1,15
+2023-03-15,16:15,Ortigas,Dine-In,Debit Card,Drinks,Ben Santos,New,Excellent,2024.89,3,10
+2023-05-16,14:15,Mandaluyong,Delivery,Debit Card,Lunch,Hana Garcia,New,Good,531.5,2,0
+2023-03-13,10:45,Pasig,Dine-In,GCash,Breakfast,Faye Mendoza,New,Good,2239.99,2,0
+2023-05-07,17:30,BGC,Delivery,Debit Card,Drinks,Ben Santos,VIP,Poor,1385.21,1,15
+2023-10-15,14:30,Makati,Delivery,Debit Card,Lunch,Gab Flores,Regular,Good,2034.01,8,5
+2023-10-03,17:00,Quezon City,Dine-In,Debit Card,Snacks,Diana Lim,VIP,Excellent,2248.54,3,5
+2023-05-15,21:45,Ortigas,Delivery,Credit Card,Lunch,Ben Santos,VIP,Excellent,849.57,3,20
+2023-10-27,21:30,Makati,Dine-In,Debit Card,Dinner,Faye Mendoza,VIP,Average,346.33,6,0
+2023-08-08,17:15,Ortigas,Delivery,Debit Card,Lunch,Ivan Ramos,VIP,Average,631.6,8,20
+2023-10-26,08:45,Alabang,Takeout,Debit Card,Dinner,Ivan Ramos,Regular,Excellent,1113.6,9,15
+2023-07-24,12:30,Quezon City,Delivery,Cash,Lunch,Hana Garcia,VIP,Excellent,2059.6,9,20
+2023-07-05,17:45,Quezon City,Dine-In,Credit Card,Dinner,Carlo Cruz,New,Good,2162.97,4,15
+2023-04-23,18:30,BGC,Delivery,GCash,Snacks,Carlo Cruz,VIP,Excellent,96.82,5,5
+2023-03-12,14:30,BGC,Dine-In,Cash,Drinks,Ben Santos,VIP,Excellent,1316.01,2,0
+2023-09-18,10:45,Makati,Dine-In,Maya,Dinner,Eli Torres,Regular,Excellent,1090.13,9,20
+2023-09-10,20:45,Alabang,Takeout,Credit Card,Dinner,Diana Lim,Regular,Excellent,617.5,8,0
+2023-02-16,08:15,Ortigas,Takeout,Credit Card,Snacks,Gab Flores,New,Good,370.07,3,0
+2023-01-25,13:30,Alabang,Dine-In,Maya,Dinner,Diana Lim,VIP,Good,897.03,9,10
+2023-02-26,16:30,Quezon City,Delivery,Maya,Breakfast,Ivan Ramos,VIP,Excellent,2361.84,3,0
+2023-03-20,18:30,Makati,Dine-In,Maya,Snacks,Ben Santos,VIP,Excellent,862.15,9,5
+2023-11-18,07:45,Pasig,Dine-In,GCash,Breakfast,Faye Mendoza,New,Excellent,1335.47,2,10
+2023-03-23,11:00,Makati,Delivery,Debit Card,Snacks,Gab Flores,Regular,Good,1781.31,9,0
+2023-12-15,16:00,Mandaluyong,Delivery,Credit Card,Dinner,Diana Lim,New,Excellent,959.98,8,0
+2023-08-05,21:45,Makati,Delivery,Debit Card,Breakfast,Faye Mendoza,VIP,Good,2431.71,9,0
+2023-11-02,20:30,Alabang,Delivery,Debit Card,Dinner,Gab Flores,Regular,Good,2409.12,5,10
+2023-02-02,19:15,Mandaluyong,Dine-In,Maya,Snacks,Diana Lim,Regular,Excellent,689.31,2,0
+2023-07-17,16:30,Mandaluyong,Dine-In,GCash,Dinner,Hana Garcia,New,Excellent,1283.34,8,0
+2023-07-15,10:15,Mandaluyong,Takeout,Cash,Breakfast,Ivan Ramos,Regular,Excellent,808.13,6,15
+2023-11-02,16:30,Pasig,Dine-In,GCash,Breakfast,Ana Reyes,Regular,Good,769.31,8,15
+2023-08-28,17:15,Makati,Delivery,Debit Card,Dinner,Gab Flores,VIP,Average,169.27,5,15
+2023-09-28,17:00,Alabang,Takeout,GCash,Lunch,Ivan Ramos,VIP,Excellent,1555.15,2,10
+2023-05-09,21:00,Makati,Delivery,Maya,Snacks,Joy Villanueva,Regular,Poor,1296.48,6,15
+2023-10-11,11:45,Pasig,Dine-In,Cash,Snacks,Eli Torres,Regular,Excellent,204.58,5,0
+2023-01-06,07:30,Quezon City,Takeout,Maya,Dinner,Ben Santos,New,Average,754.32,5,0
+2023-12-15,18:15,BGC,Delivery,Cash,Lunch,Joy Villanueva,New,Good,2278.0,1,10
+2023-02-28,08:30,Alabang,Takeout,Debit Card,Breakfast,Faye Mendoza,Regular,Good,659.74,2,0
+2023-12-16,12:45,Alabang,Takeout,Cash,Drinks,Gab Flores,VIP,Good,430.65,8,10
+2023-10-02,09:15,Makati,Dine-In,Cash,Drinks,Ben Santos,Regular,Good,1264.48,3,0
+2023-05-17,09:30,BGC,Delivery,Cash,Dinner,Ben Santos,Regular,Average,2465.27,3,0
+2023-11-25,15:30,Ortigas,Takeout,GCash,Lunch,Joy Villanueva,VIP,Average,665.77,8,0
+2023-06-24,20:15,Ortigas,Takeout,GCash,Lunch,Joy Villanueva,VIP,Good,1706.57,8,15
+2023-02-27,11:45,Pasig,Delivery,Debit Card,Snacks,Ana Reyes,New,Excellent,1923.12,2,0
+2023-05-31,19:30,Ortigas,Takeout,Cash,Breakfast,Diana Lim,New,Excellent,655.08,8,0
+2023-08-11,18:30,Alabang,Takeout,Credit Card,Lunch,Gab Flores,New,Average,1842.28,1,10
+2023-03-22,19:00,Ortigas,Takeout,Debit Card,Drinks,Ivan Ramos,New,Good,970.04,6,10
+2023-08-21,14:00,Quezon City,Delivery,Cash,Breakfast,Carlo Cruz,VIP,Good,1610.18,8,10
+2023-01-02,09:15,Quezon City,Delivery,Cash,Breakfast,Gab Flores,Regular,Good,1613.14,3,5
+2023-05-15,20:45,Quezon City,Delivery,GCash,Dinner,Gab Flores,New,Average,1376.57,8,0
+2023-09-14,20:30,Ortigas,Delivery,Debit Card,Lunch,Gab Flores,New,Good,298.5,1,10
+2023-04-02,08:45,Pasig,Dine-In,Cash,Dinner,Ben Santos,VIP,Average,2101.43,9,0
+2023-09-17,07:30,Mandaluyong,Takeout,Cash,Lunch,Faye Mendoza,VIP,Average,856.29,9,10
+2023-02-24,15:00,Mandaluyong,Delivery,Debit Card,Snacks,Ben Santos,Regular,Excellent,531.37,5,5
+2023-11-17,14:30,BGC,Takeout,Credit Card,Dinner,Faye Mendoza,Regular,Excellent,178.68,4,15
+2023-06-02,17:30,Mandaluyong,Takeout,Debit Card,Dinner,Joy Villanueva,VIP,Average,1509.96,6,0
+2023-11-24,16:45,Mandaluyong,Dine-In,Debit Card,Drinks,Carlo Cruz,New,Excellent,1719.71,7,5
+2023-09-17,20:30,Quezon City,Delivery,Credit Card,Dinner,Ben Santos,New,Poor,120.14,5,15
+2023-11-08,08:15,Quezon City,Delivery,Debit Card,Lunch,Faye Mendoza,New,Excellent,1319.27,9,20
+2023-04-12,14:00,Ortigas,Takeout,Cash,Drinks,Ben Santos,Regular,Excellent,628.12,3,20
+2023-03-20,16:30,BGC,Delivery,Debit Card,Dinner,Eli Torres,New,Poor,1641.32,7,0
+2023-07-11,21:15,Makati,Takeout,Credit Card,Dinner,Ben Santos,New,Good,501.97,5,0
+2023-03-24,17:00,Alabang,Takeout,Maya,Snacks,Carlo Cruz,VIP,Excellent,1752.07,7,0
+2023-10-04,17:45,BGC,Dine-In,Debit Card,Dinner,Carlo Cruz,New,Average,1015.9,2,0
+2023-09-29,21:30,BGC,Dine-In,GCash,Breakfast,Faye Mendoza,VIP,Good,2346.89,4,5
+2023-01-01,17:45,Pasig,Dine-In,Cash,Drinks,Faye Mendoza,New,Good,412.8,2,15
+2023-11-03,08:15,Ortigas,Takeout,Cash,Breakfast,Joy Villanueva,Regular,Excellent,905.38,7,0
+2023-06-15,07:00,Pasig,Delivery,GCash,Drinks,Carlo Cruz,New,Average,354.61,2,15
+2023-09-08,11:45,BGC,Dine-In,GCash,Snacks,Carlo Cruz,New,Average,2317.76,1,15
+2023-01-10,08:00,BGC,Delivery,Debit Card,Dinner,Ana Reyes,VIP,Excellent,2203.16,9,5
+2023-02-27,10:15,BGC,Dine-In,GCash,Dinner,Gab Flores,VIP,Average,704.22,1,5
+2023-07-05,13:45,Mandaluyong,Dine-In,Maya,Dinner,Hana Garcia,VIP,Average,1677.16,8,5
+2023-06-07,12:45,Alabang,Takeout,Credit Card,Drinks,Ben Santos,New,Good,2057.68,2,0
+2023-05-03,16:15,Alabang,Dine-In,GCash,Dinner,Diana Lim,New,Good,1423.59,8,20
+2023-01-30,21:45,Pasig,Dine-In,GCash,Breakfast,Joy Villanueva,Regular,Excellent,1361.75,3,5
+2023-05-04,17:00,BGC,Takeout,Maya,Dinner,Gab Flores,New,Excellent,665.28,6,0
+2023-10-18,20:45,Alabang,Delivery,Cash,Snacks,Hana Garcia,Regular,Good,305.31,3,5
+2023-02-10,16:45,Quezon City,Dine-In,Cash,Breakfast,Ana Reyes,VIP,Average,2251.26,7,10
+2023-02-13,11:00,Alabang,Takeout,Debit Card,Dinner,Diana Lim,VIP,Good,2259.01,9,15
+2023-09-06,18:30,Ortigas,Dine-In,Maya,Dinner,Faye Mendoza,VIP,Good,1612.11,2,5
+2023-02-05,10:45,Ortigas,Takeout,Credit Card,Lunch,Carlo Cruz,Regular,Excellent,900.45,5,0
+2023-09-30,14:15,Alabang,Delivery,Credit Card,Drinks,Eli Torres,New,Excellent,925.09,6,15
+2023-03-06,20:30,Quezon City,Delivery,Maya,Breakfast,Joy Villanueva,VIP,Good,1836.81,4,15
+2023-03-07,08:30,Ortigas,Takeout,Credit Card,Lunch,Ivan Ramos,New,Excellent,2251.01,4,5
+2023-12-04,15:30,Mandaluyong,Takeout,Cash,Snacks,Carlo Cruz,New,Good,2226.75,4,20
+2023-09-01,07:45,Alabang,Takeout,Credit Card,Drinks,Eli Torres,VIP,Excellent,1967.3,2,0
+2023-10-09,11:15,Mandaluyong,Delivery,Credit Card,Breakfast,Hana Garcia,Regular,Average,1633.72,4,20
+2023-03-26,08:45,Alabang,Dine-In,Maya,Dinner,Faye Mendoza,New,Excellent,283.62,1,5
+2023-05-16,08:15,Makati,Delivery,Maya,Breakfast,Diana Lim,VIP,Good,471.14,6,15
+2023-09-28,17:00,Makati,Takeout,Credit Card,Dinner,Hana Garcia,New,Good,2254.5,1,0
+2023-11-07,07:30,Makati,Takeout,GCash,Drinks,Carlo Cruz,New,Excellent,1547.56,6,15
+2023-08-05,10:15,Ortigas,Delivery,Maya,Dinner,Carlo Cruz,New,Excellent,102.26,1,20
+2023-04-19,19:15,Mandaluyong,Takeout,Debit Card,Snacks,Diana Lim,New,Excellent,325.56,6,0
+2023-10-04,08:15,Mandaluyong,Delivery,Debit Card,Dinner,Ivan Ramos,New,Average,1685.67,8,0
+2023-12-20,16:15,Mandaluyong,Takeout,Cash,Snacks,Eli Torres,Regular,Excellent,92.25,2,10
+2023-04-13,20:15,Quezon City,Dine-In,Credit Card,Drinks,Hana Garcia,Regular,Good,469.16,2,15
+2023-06-09,12:15,Mandaluyong,Dine-In,GCash,Drinks,Faye Mendoza,VIP,Poor,1407.94,4,5
+2023-07-24,19:00,Quezon City,Takeout,Cash,Breakfast,Carlo Cruz,Regular,Average,1754.39,3,0
+2023-12-10,11:15,Makati,Delivery,Credit Card,Snacks,Hana Garcia,Regular,Excellent,1657.75,4,10
+2023-11-29,09:30,Makati,Dine-In,Maya,Snacks,Ivan Ramos,Regular,Poor,622.73,7,5
+2023-07-11,19:15,Ortigas,Delivery,Debit Card,Lunch,Hana Garcia,New,Excellent,1803.47,1,0
+2023-08-13,08:00,Alabang,Takeout,GCash,Lunch,Diana Lim,New,Good,654.14,6,5
+2023-09-22,09:00,Makati,Delivery,Debit Card,Lunch,Faye Mendoza,VIP,Average,867.47,3,0
+2023-08-20,12:15,Alabang,Dine-In,Maya,Dinner,Ana Reyes,VIP,Good,1886.51,7,0
+2023-03-03,16:30,Alabang,Delivery,Credit Card,Lunch,Diana Lim,VIP,Good,1652.11,2,0
+2023-05-07,07:15,Ortigas,Delivery,Maya,Snacks,Hana Garcia,New,Excellent,2135.12,2,0
+2023-04-26,11:00,BGC,Takeout,Maya,Dinner,Ana Reyes,Regular,Excellent,1671.42,4,10
+2023-02-02,09:45,BGC,Takeout,Debit Card,Drinks,Carlo Cruz,Regular,Good,1455.31,1,5
+2023-06-23,15:00,Pasig,Takeout,GCash,Breakfast,Ana Reyes,New,Excellent,306.69,3,0
+2023-01-11,18:00,Ortigas,Dine-In,Maya,Lunch,Ivan Ramos,VIP,Poor,969.87,9,0
+2023-10-29,14:45,Pasig,Dine-In,Debit Card,Drinks,Ben Santos,VIP,Poor,721.79,7,0
+2023-10-11,19:30,Pasig,Takeout,GCash,Snacks,Ivan Ramos,VIP,Average,670.45,7,20
+2023-04-28,15:00,BGC,Takeout,Credit Card,Breakfast,Diana Lim,New,Good,2434.69,4,15
+2023-10-29,14:15,Ortigas,Dine-In,Credit Card,Drinks,Ben Santos,VIP,Good,1031.3,2,20
+2023-04-23,16:00,BGC,Dine-In,Cash,Breakfast,Diana Lim,VIP,Poor,2238.75,4,20
+2023-01-04,18:30,Pasig,Dine-In,Debit Card,Lunch,Joy Villanueva,New,Average,1607.36,6,0
+2023-02-06,14:00,Ortigas,Dine-In,GCash,Snacks,Faye Mendoza,Regular,Good,2003.44,3,0
+2023-12-29,07:45,Pasig,Takeout,Maya,Breakfast,Gab Flores,New,Excellent,1296.38,1,5
+2023-11-20,20:45,Mandaluyong,Dine-In,Credit Card,Drinks,Carlo Cruz,New,Excellent,1476.11,8,20
+2023-01-31,13:00,Alabang,Takeout,GCash,Lunch,Carlo Cruz,New,Good,1271.89,5,20
+2023-04-28,14:45,Ortigas,Delivery,Debit Card,Lunch,Joy Villanueva,New,Good,552.49,5,10
+2023-02-04,08:00,Ortigas,Delivery,Cash,Drinks,Hana Garcia,Regular,Average,1828.33,4,0
+2023-01-17,12:15,Alabang,Dine-In,Credit Card,Drinks,Eli Torres,VIP,Excellent,759.47,6,0
+2023-06-19,08:15,Pasig,Delivery,GCash,Breakfast,Diana Lim,New,Excellent,138.84,3,5
+2023-02-06,11:30,Mandaluyong,Delivery,GCash,Dinner,Gab Flores,Regular,Excellent,1642.04,9,15
+2023-09-21,13:30,Quezon City,Delivery,GCash,Lunch,Gab Flores,VIP,Excellent,508.61,5,0
+2023-05-02,14:45,Alabang,Dine-In,Debit Card,Breakfast,Ivan Ramos,VIP,Excellent,2355.91,3,10
+2023-05-23,08:00,BGC,Dine-In,Debit Card,Drinks,Ivan Ramos,VIP,Good,2388.51,1,0
+2023-12-09,20:15,Pasig,Delivery,Debit Card,Breakfast,Eli Torres,New,Good,2293.97,6,10
+2023-09-06,13:45,Alabang,Takeout,Maya,Drinks,Hana Garcia,New,Good,975.78,2,0
+2023-04-20,21:15,Alabang,Delivery,GCash,Snacks,Joy Villanueva,VIP,Excellent,117.41,3,10
+2023-10-04,13:30,Ortigas,Dine-In,Credit Card,Drinks,Ana Reyes,VIP,Excellent,2326.53,1,0
+2023-03-09,20:45,BGC,Dine-In,Debit Card,Drinks,Ivan Ramos,VIP,Good,1116.21,9,20
+2023-10-20,13:45,BGC,Dine-In,Debit Card,Drinks,Hana Garcia,VIP,Average,2419.3,8,0
+2023-10-23,18:00,BGC,Delivery,GCash,Dinner,Faye Mendoza,VIP,Excellent,2411.96,2,10
+2023-08-31,12:45,Alabang,Takeout,Debit Card,Drinks,Carlo Cruz,VIP,Average,2144.28,8,0
+2023-05-05,12:30,Quezon City,Dine-In,Maya,Lunch,Carlo Cruz,Regular,Excellent,792.57,9,0
+2023-08-31,12:15,Makati,Dine-In,Maya,Lunch,Hana Garcia,VIP,Average,1011.94,1,0
+2023-07-28,17:45,Pasig,Delivery,Debit Card,Breakfast,Eli Torres,New,Average,2139.75,5,0
+2023-04-08,08:00,Makati,Takeout,GCash,Dinner,Joy Villanueva,New,Excellent,846.95,8,10
+2023-02-18,20:00,Alabang,Delivery,GCash,Breakfast,Gab Flores,New,Good,490.17,2,5
+2023-02-19,08:45,Makati,Dine-In,GCash,Lunch,Eli Torres,VIP,Excellent,1427.46,4,0
+2023-12-04,08:30,Alabang,Takeout,Cash,Lunch,Hana Garcia,New,Average,2345.49,7,10
+2023-08-09,19:15,Makati,Takeout,Debit Card,Snacks,Joy Villanueva,Regular,Good,1764.39,3,0
+2023-07-01,15:00,BGC,Dine-In,GCash,Drinks,Joy Villanueva,VIP,Good,1459.55,5,0
+2023-08-05,16:30,Mandaluyong,Takeout,Maya,Lunch,Diana Lim,New,Good,315.17,8,0
+2023-07-30,17:00,BGC,Takeout,Credit Card,Breakfast,Ben Santos,Regular,Average,1568.32,3,10
+2023-08-28,13:30,BGC,Delivery,Credit Card,Breakfast,Carlo Cruz,Regular,Excellent,2475.93,4,5
+2023-01-28,20:45,Ortigas,Dine-In,GCash,Drinks,Hana Garcia,New,Good,419.0,9,20
+2023-12-11,20:00,Ortigas,Dine-In,Credit Card,Drinks,Gab Flores,Regular,Excellent,1334.36,7,0
+2023-12-01,11:30,Makati,Dine-In,Credit Card,Snacks,Ben Santos,New,Excellent,2203.24,1,0
+2023-11-27,12:00,Alabang,Dine-In,Cash,Dinner,Faye Mendoza,Regular,Good,1872.66,4,20
+2023-02-20,16:15,BGC,Dine-In,Maya,Breakfast,Ivan Ramos,VIP,Excellent,1766.78,4,15
+2023-02-01,09:45,Makati,Takeout,Maya,Drinks,Diana Lim,VIP,Excellent,1780.01,9,20
+2023-07-26,10:00,Ortigas,Delivery,Cash,Breakfast,Ivan Ramos,VIP,Average,949.97,6,0
+2023-06-23,12:30,Mandaluyong,Dine-In,Cash,Drinks,Ben Santos,VIP,Excellent,790.49,9,0
+2023-02-25,08:30,Pasig,Delivery,Credit Card,Lunch,Ben Santos,VIP,Good,2038.65,6,10
+2023-05-08,16:15,Makati,Delivery,Debit Card,Breakfast,Ivan Ramos,New,Excellent,2040.47,6,10
+2023-04-09,19:45,Mandaluyong,Takeout,Credit Card,Lunch,Gab Flores,VIP,Excellent,2178.32,5,0
+2023-04-08,20:00,Pasig,Dine-In,Cash,Breakfast,Gab Flores,VIP,Excellent,2290.04,5,5
+2023-10-02,16:30,Quezon City,Takeout,Maya,Dinner,Ana Reyes,VIP,Good,1317.45,2,0
+2023-08-18,07:15,Makati,Dine-In,Credit Card,Snacks,Faye Mendoza,VIP,Good,1293.67,8,0
+2023-03-13,11:30,Makati,Takeout,Debit Card,Lunch,Gab Flores,Regular,Excellent,2011.87,8,0
+2023-08-05,21:30,Quezon City,Delivery,Credit Card,Drinks,Faye Mendoza,VIP,Excellent,1652.91,1,20
+2023-04-04,12:00,Quezon City,Dine-In,GCash,Dinner,Faye Mendoza,VIP,Poor,1778.76,8,15
+2023-05-23,09:15,Makati,Delivery,Credit Card,Breakfast,Ben Santos,New,Excellent,2005.82,5,0
+2023-08-25,16:45,Quezon City,Delivery,Cash,Lunch,Faye Mendoza,Regular,Average,2233.81,2,0
+2023-05-08,08:15,BGC,Takeout,Maya,Breakfast,Diana Lim,New,Excellent,897.95,2,0
+2023-02-08,18:00,Pasig,Dine-In,Maya,Breakfast,Ivan Ramos,VIP,Good,988.91,6,15
+2023-08-15,08:15,Pasig,Delivery,Cash,Breakfast,Ana Reyes,New,Excellent,307.44,9,15
+2023-10-09,13:45,Pasig,Takeout,GCash,Snacks,Hana Garcia,New,Average,1479.44,1,15
+2023-02-20,14:30,BGC,Dine-In,Cash,Snacks,Eli Torres,VIP,Good,166.98,6,0
+2023-01-26,09:30,Alabang,Dine-In,Credit Card,Drinks,Ana Reyes,Regular,Good,1206.75,9,0
+2023-11-30,11:30,Quezon City,Delivery,Cash,Lunch,Diana Lim,Regular,Excellent,1393.2,8,0
+2023-10-04,19:00,Mandaluyong,Dine-In,Cash,Dinner,Ana Reyes,New,Good,773.43,6,10
+2023-01-08,21:00,Quezon City,Delivery,GCash,Dinner,Faye Mendoza,VIP,Good,1509.82,3,10
+2023-02-17,09:15,Makati,Dine-In,Credit Card,Dinner,Ben Santos,New,Excellent,153.81,8,0
+2023-05-02,19:00,Ortigas,Takeout,Debit Card,Breakfast,Eli Torres,New,Excellent,170.38,9,15
+2023-03-27,17:00,Pasig,Delivery,Debit Card,Snacks,Gab Flores,New,Average,2070.69,1,0
+2023-07-28,11:45,Quezon City,Delivery,Maya,Lunch,Ben Santos,VIP,Excellent,951.66,9,0
+2023-09-06,17:45,Mandaluyong,Dine-In,Cash,Breakfast,Faye Mendoza,VIP,Good,387.49,6,0
+2023-09-04,14:45,Makati,Dine-In,Maya,Snacks,Faye Mendoza,Regular,Good,1343.83,6,0
+2023-04-20,13:30,BGC,Delivery,GCash,Snacks,Eli Torres,VIP,Average,1943.38,4,0
+2023-07-25,10:00,Alabang,Dine-In,Debit Card,Lunch,Eli Torres,New,Poor,602.29,1,10
+2023-01-31,12:45,BGC,Takeout,Cash,Lunch,Carlo Cruz,New,Poor,1587.39,8,20
+2023-03-26,08:30,Mandaluyong,Dine-In,GCash,Lunch,Joy Villanueva,Regular,Excellent,286.54,2,15
+2023-07-14,17:45,Makati,Takeout,GCash,Breakfast,Joy Villanueva,VIP,Average,205.07,1,5
+2023-01-02,15:30,Pasig,Takeout,Cash,Drinks,Ben Santos,New,Excellent,1365.88,2,20
+2023-07-19,07:15,Quezon City,Takeout,GCash,Lunch,Gab Flores,Regular,Good,1388.34,1,15
+2023-05-16,13:00,Makati,Takeout,Cash,Drinks,Ana Reyes,Regular,Good,1622.58,1,5
+2023-08-21,07:15,Alabang,Takeout,Cash,Breakfast,Faye Mendoza,New,Excellent,1837.14,9,0
+2023-05-27,11:15,BGC,Dine-In,Credit Card,Drinks,Faye Mendoza,New,Poor,2441.56,1,0
+2023-08-05,19:15,Alabang,Takeout,Maya,Dinner,Carlo Cruz,VIP,Excellent,1329.45,4,0
+2023-12-23,19:30,Alabang,Dine-In,GCash,Drinks,Ben Santos,Regular,Good,861.55,6,0
+2023-10-12,11:30,Mandaluyong,Takeout,GCash,Lunch,Ben Santos,New,Average,2004.35,7,20
+2023-12-05,08:00,Mandaluyong,Delivery,Credit Card,Breakfast,Ivan Ramos,Regular,Average,735.41,2,0
+2023-09-07,14:45,Quezon City,Takeout,Credit Card,Lunch,Eli Torres,VIP,Excellent,1142.31,6,20
+2023-03-21,09:15,Mandaluyong,Delivery,Credit Card,Dinner,Gab Flores,New,Good,269.86,7,10
+2023-04-08,13:15,Mandaluyong,Takeout,Debit Card,Lunch,Eli Torres,VIP,Average,141.35,2,5
+2023-06-01,15:30,Makati,Takeout,Debit Card,Lunch,Gab Flores,Regular,Excellent,2409.61,2,0
+2023-04-22,08:45,Pasig,Takeout,Debit Card,Lunch,Diana Lim,VIP,Good,2103.07,7,20
+2023-01-30,20:00,Quezon City,Delivery,Cash,Snacks,Hana Garcia,VIP,Excellent,1764.26,1,5
+2023-10-24,13:00,Makati,Delivery,GCash,Dinner,Joy Villanueva,Regular,Good,1069.67,8,15
+2023-10-05,14:00,Pasig,Takeout,Maya,Lunch,Joy Villanueva,VIP,Average,499.37,3,5
+2023-02-01,20:30,Alabang,Dine-In,Cash,Lunch,Gab Flores,Regular,Good,458.58,6,15
+2023-06-10,16:45,Makati,Takeout,GCash,Lunch,Joy Villanueva,New,Good,685.59,9,20
+2023-01-30,16:45,Ortigas,Delivery,GCash,Breakfast,Eli Torres,Regular,Good,1409.13,6,10
+2023-01-26,18:45,Makati,Takeout,Credit Card,Snacks,Faye Mendoza,Regular,Good,1809.32,9,20
+2023-10-27,11:00,Mandaluyong,Delivery,Credit Card,Breakfast,Eli Torres,New,Excellent,1677.68,7,15
+2023-09-02,13:00,Pasig,Delivery,Cash,Snacks,Gab Flores,Regular,Excellent,757.44,9,5
+2023-09-15,12:15,Quezon City,Delivery,Credit Card,Lunch,Ben Santos,New,Good,2390.77,2,5
+2023-09-29,19:45,Quezon City,Takeout,GCash,Dinner,Eli Torres,New,Good,1865.71,8,15
+2023-03-22,20:30,Pasig,Delivery,Credit Card,Drinks,Joy Villanueva,Regular,Good,1421.54,8,0
+2023-01-30,08:45,Mandaluyong,Delivery,Debit Card,Drinks,Carlo Cruz,VIP,Excellent,1560.36,2,10
+2023-09-18,20:00,BGC,Takeout,Credit Card,Lunch,Ivan Ramos,VIP,Excellent,1095.43,4,0
+2023-02-11,10:45,Makati,Delivery,GCash,Breakfast,Faye Mendoza,New,Excellent,679.51,7,0
+2023-04-06,16:45,Mandaluyong,Takeout,Cash,Dinner,Joy Villanueva,VIP,Poor,941.45,4,5
+2023-02-05,15:00,Ortigas,Delivery,Maya,Snacks,Carlo Cruz,VIP,Good,1913.99,4,0
+2023-11-01,13:30,Alabang,Dine-In,Credit Card,Lunch,Gab Flores,Regular,Excellent,114.83,6,0
+2023-02-04,18:30,Pasig,Dine-In,GCash,Dinner,Diana Lim,New,Excellent,360.9,6,20
+2023-12-12,10:30,Makati,Delivery,Maya,Dinner,Carlo Cruz,New,Poor,191.33,3,0
+2023-05-01,19:15,Quezon City,Dine-In,Maya,Snacks,Hana Garcia,Regular,Excellent,178.56,9,0
+2023-07-26,08:00,Alabang,Takeout,Debit Card,Dinner,Diana Lim,VIP,Average,2150.21,2,15
+2023-03-03,15:15,BGC,Dine-In,Maya,Breakfast,Ana Reyes,New,Excellent,1782.85,6,0
+2023-10-19,21:30,Ortigas,Delivery,GCash,Breakfast,Faye Mendoza,VIP,Poor,1227.5,7,5
+2023-05-07,12:15,Quezon City,Delivery,GCash,Breakfast,Joy Villanueva,New,Average,316.76,9,0
+2023-10-24,10:00,Pasig,Takeout,Credit Card,Dinner,Ana Reyes,New,Good,1269.71,3,0
+2023-11-01,09:30,Makati,Delivery,Credit Card,Breakfast,Eli Torres,New,Excellent,1225.8,3,5
+2023-01-21,10:15,Pasig,Takeout,Credit Card,Snacks,Gab Flores,New,Excellent,499.15,7,0
+2023-11-14,16:15,Alabang,Dine-In,Maya,Dinner,Faye Mendoza,VIP,Good,1129.92,4,15
+2023-02-11,19:00,Makati,Dine-In,Maya,Drinks,Ben Santos,VIP,Good,1044.38,8,20
+2023-08-03,09:45,Mandaluyong,Takeout,Debit Card,Dinner,Diana Lim,VIP,Excellent,1570.36,7,5
+2023-12-03,14:45,BGC,Takeout,Credit Card,Snacks,Ben Santos,VIP,Excellent,1616.93,5,20
+2023-10-26,17:30,Mandaluyong,Delivery,Cash,Drinks,Ana Reyes,Regular,Good,189.64,7,0
+2023-10-17,20:30,Mandaluyong,Dine-In,Debit Card,Dinner,Carlo Cruz,New,Good,986.56,3,0
+2023-09-25,09:45,Pasig,Takeout,Cash,Breakfast,Carlo Cruz,New,Excellent,1594.58,2,0
+2023-06-11,08:45,Alabang,Dine-In,Maya,Lunch,Gab Flores,New,Excellent,1297.59,6,0
+2023-05-14,14:30,BGC,Takeout,Debit Card,Lunch,Ana Reyes,Regular,Poor,2152.71,2,0
+2023-04-15,19:30,Makati,Dine-In,Debit Card,Breakfast,Ivan Ramos,VIP,Good,1674.04,3,10
+2023-12-09,16:00,Makati,Delivery,GCash,Lunch,Faye Mendoza,New,Average,474.3,6,0
+2023-06-10,12:00,Ortigas,Dine-In,Maya,Lunch,Diana Lim,VIP,Good,250.78,5,0
+2023-05-03,11:45,Quezon City,Dine-In,Maya,Breakfast,Carlo Cruz,VIP,Excellent,1634.65,8,5
+2023-05-16,14:00,Ortigas,Dine-In,Debit Card,Breakfast,Carlo Cruz,Regular,Excellent,144.16,9,0
+2023-07-22,07:30,Ortigas,Dine-In,Maya,Dinner,Ben Santos,Regular,Excellent,1497.58,3,5
+2023-03-09,20:30,Makati,Dine-In,Debit Card,Dinner,Ben Santos,VIP,Average,2355.36,3,5
+2023-12-10,08:00,Pasig,Delivery,GCash,Breakfast,Joy Villanueva,New,Good,1472.65,3,0
+2023-11-27,16:45,Mandaluyong,Takeout,Debit Card,Snacks,Eli Torres,New,Excellent,1019.37,6,5
+2023-06-03,14:00,Alabang,Dine-In,Maya,Lunch,Ivan Ramos,Regular,Poor,1636.76,1,10
+2023-08-23,14:15,Mandaluyong,Delivery,Maya,Dinner,Ben Santos,Regular,Excellent,1188.97,7,10
+2023-06-11,12:45,Mandaluyong,Dine-In,Debit Card,Lunch,Ben Santos,Regular,Poor,1400.39,1,20
+2023-02-07,15:15,BGC,Dine-In,Debit Card,Drinks,Faye Mendoza,Regular,Poor,2358.34,5,0
+2023-01-05,07:45,Makati,Takeout,Debit Card,Breakfast,Joy Villanueva,Regular,Excellent,1014.37,8,20
+2023-08-23,08:30,Alabang,Dine-In,Credit Card,Snacks,Ben Santos,Regular,Excellent,2406.08,4,20
+2023-11-15,18:00,Pasig,Delivery,Maya,Drinks,Diana Lim,Regular,Good,2270.95,5,15
+2023-10-16,15:15,BGC,Delivery,Maya,Drinks,Faye Mendoza,New,Good,553.81,4,0
+2023-02-21,07:15,Quezon City,Takeout,Credit Card,Drinks,Eli Torres,Regular,Good,247.85,4,0
+2023-02-07,18:45,Pasig,Dine-In,Debit Card,Breakfast,Ana Reyes,Regular,Poor,323.88,8,5
+2023-10-03,14:15,Ortigas,Delivery,GCash,Dinner,Faye Mendoza,New,Good,124.1,2,5
+2023-04-20,12:30,Pasig,Dine-In,Debit Card,Breakfast,Ana Reyes,New,Excellent,308.55,1,15
+2023-09-17,21:30,Pasig,Dine-In,Debit Card,Dinner,Carlo Cruz,VIP,Excellent,1732.88,3,5
+2023-05-16,13:45,Mandaluyong,Dine-In,Credit Card,Drinks,Joy Villanueva,Regular,Good,252.28,9,0
+2023-03-09,19:30,Pasig,Takeout,Maya,Drinks,Eli Torres,Regular,Excellent,851.92,4,20
+2023-06-28,17:00,Ortigas,Dine-In,Debit Card,Snacks,Joy Villanueva,Regular,Average,2124.6,5,0
+2023-02-05,19:30,Ortigas,Delivery,Maya,Dinner,Eli Torres,Regular,Excellent,136.32,2,10
+2023-05-06,08:30,Makati,Dine-In,Cash,Drinks,Joy Villanueva,VIP,Excellent,2051.01,4,0
+2023-07-09,08:45,Pasig,Delivery,Maya,Lunch,Faye Mendoza,New,Excellent,762.09,2,0
+2023-05-26,11:30,Mandaluyong,Dine-In,GCash,Snacks,Joy Villanueva,New,Good,365.96,2,0
+2023-03-22,18:15,Pasig,Delivery,GCash,Breakfast,Hana Garcia,Regular,Excellent,1766.1,4,0
+2023-08-13,12:00,Quezon City,Delivery,Debit Card,Snacks,Eli Torres,Regular,Average,1602.04,6,15
+2023-10-06,16:15,Quezon City,Dine-In,Maya,Lunch,Ana Reyes,Regular,Good,2203.48,7,0
+2023-12-27,21:30,Mandaluyong,Dine-In,Debit Card,Dinner,Eli Torres,VIP,Average,1858.87,3,5
+2023-06-04,11:45,Makati,Delivery,Credit Card,Breakfast,Carlo Cruz,VIP,Good,2024.42,3,0
+2023-11-10,09:00,Makati,Takeout,GCash,Breakfast,Diana Lim,New,Excellent,762.52,6,20
+2023-12-01,11:45,Ortigas,Dine-In,Debit Card,Dinner,Hana Garcia,Regular,Average,509.4,3,10
+2023-09-28,17:30,Ortigas,Takeout,Credit Card,Snacks,Gab Flores,Regular,Excellent,1896.49,2,5
+2023-01-05,20:15,BGC,Dine-In,Debit Card,Drinks,Eli Torres,Regular,Good,2032.54,8,0
+2023-12-08,17:00,Mandaluyong,Dine-In,Maya,Snacks,Ben Santos,Regular,Excellent,2477.02,5,10
+2023-10-11,17:45,Pasig,Dine-In,Maya,Lunch,Faye Mendoza,VIP,Average,1078.53,1,5
+2023-06-03,15:30,Alabang,Dine-In,Maya,Drinks,Faye Mendoza,New,Poor,980.28,3,15
+2023-12-06,07:30,Mandaluyong,Takeout,Maya,Snacks,Joy Villanueva,New,Good,1958.92,8,15
+2023-02-23,11:15,BGC,Dine-In,Cash,Dinner,Joy Villanueva,VIP,Good,904.74,4,15
+2023-03-10,10:30,Ortigas,Delivery,Credit Card,Lunch,Faye Mendoza,Regular,Average,2332.43,7,15
+2023-05-16,19:45,Mandaluyong,Delivery,Credit Card,Lunch,Ivan Ramos,New,Excellent,2157.36,2,0
+2023-03-01,10:15,Mandaluyong,Takeout,Maya,Lunch,Hana Garcia,New,Poor,1118.17,7,0
+2023-02-24,09:15,Ortigas,Dine-In,Cash,Drinks,Hana Garcia,VIP,Excellent,1897.11,5,5
+2023-10-11,08:30,BGC,Delivery,Maya,Breakfast,Ana Reyes,Regular,Poor,1905.99,5,0
+2023-03-21,20:00,Ortigas,Takeout,Cash,Drinks,Eli Torres,New,Good,329.56,6,15
+2023-05-20,15:00,Makati,Dine-In,Maya,Snacks,Gab Flores,Regular,Average,2264.18,9,20
+2023-05-25,17:30,Pasig,Delivery,GCash,Breakfast,Faye Mendoza,New,Good,1302.71,6,0
+2023-11-06,21:15,Ortigas,Delivery,GCash,Snacks,Eli Torres,VIP,Good,2080.03,8,20
+2023-04-18,16:45,BGC,Takeout,Debit Card,Breakfast,Hana Garcia,Regular,Good,854.52,7,10
+2023-06-25,09:15,Quezon City,Dine-In,Maya,Drinks,Carlo Cruz,VIP,Excellent,2247.17,9,20
+2023-04-15,09:15,Makati,Dine-In,Credit Card,Lunch,Faye Mendoza,New,Good,1021.87,4,10
+2023-12-18,18:45,Quezon City,Delivery,Debit Card,Dinner,Eli Torres,VIP,Good,106.23,2,10
+2023-11-21,07:45,Alabang,Delivery,GCash,Lunch,Hana Garcia,VIP,Average,2271.02,7,15
+2023-05-16,12:15,Ortigas,Delivery,Maya,Drinks,Diana Lim,VIP,Good,300.91,6,10
+2023-09-16,14:30,Makati,Dine-In,Debit Card,Breakfast,Hana Garcia,New,Excellent,852.74,1,0
+2023-09-08,19:45,Pasig,Takeout,Maya,Lunch,Joy Villanueva,Regular,Excellent,2379.15,9,5
+2023-05-09,10:15,Ortigas,Takeout,GCash,Drinks,Ben Santos,VIP,Good,2380.47,9,5
+2023-01-27,11:45,Pasig,Dine-In,Debit Card,Snacks,Ivan Ramos,Regular,Excellent,1467.72,2,15
+2023-02-17,21:15,Mandaluyong,Takeout,GCash,Dinner,Ivan Ramos,New,Excellent,1609.05,3,0
+2023-11-21,12:45,Quezon City,Delivery,Cash,Lunch,Joy Villanueva,Regular,Average,1165.24,5,20
+2023-08-05,14:30,Makati,Takeout,GCash,Breakfast,Joy Villanueva,VIP,Good,789.57,5,0
+2023-05-22,19:45,Pasig,Takeout,Maya,Snacks,Faye Mendoza,VIP,Good,875.37,1,20
+2023-01-23,15:45,BGC,Takeout,Credit Card,Drinks,Diana Lim,VIP,Excellent,1707.49,8,0
+2023-01-02,09:15,Pasig,Delivery,GCash,Dinner,Diana Lim,VIP,Good,1900.75,8,10
+2023-06-20,19:15,BGC,Dine-In,Credit Card,Breakfast,Faye Mendoza,VIP,Excellent,1995.62,4,0
+2023-03-08,20:30,Ortigas,Delivery,Cash,Drinks,Eli Torres,VIP,Good,1990.88,7,0
+2023-11-23,07:45,Makati,Dine-In,Debit Card,Drinks,Faye Mendoza,New,Excellent,300.72,3,0
+2023-05-15,20:30,Pasig,Dine-In,Debit Card,Lunch,Gab Flores,New,Average,1276.5,6,5
+2023-03-24,15:00,Alabang,Dine-In,Credit Card,Lunch,Gab Flores,New,Good,219.29,9,0
+2023-08-15,18:00,Pasig,Takeout,Debit Card,Breakfast,Ivan Ramos,Regular,Good,1409.86,1,5
+2023-10-10,11:00,Alabang,Takeout,GCash,Drinks,Hana Garcia,Regular,Good,1148.5,5,0
+2023-12-28,19:15,Makati,Dine-In,Credit Card,Lunch,Faye Mendoza,New,Good,2228.24,4,0
+2023-08-07,11:45,Pasig,Dine-In,Maya,Dinner,Faye Mendoza,Regular,Excellent,929.21,8,15
+2023-10-15,21:15,BGC,Takeout,GCash,Dinner,Eli Torres,Regular,Average,363.3,1,15
+2023-01-05,20:45,Pasig,Delivery,GCash,Drinks,Ana Reyes,VIP,Excellent,426.04,9,10
+2023-02-27,08:15,Quezon City,Dine-In,GCash,Lunch,Ivan Ramos,VIP,Poor,1922.86,6,0
+2023-02-08,20:45,Ortigas,Delivery,Maya,Breakfast,Ivan Ramos,Regular,Average,1576.09,4,10
+2023-12-20,21:30,Mandaluyong,Takeout,Cash,Breakfast,Ivan Ramos,Regular,Excellent,324.72,9,5
+2023-03-18,21:00,BGC,Dine-In,Debit Card,Breakfast,Hana Garcia,New,Average,283.54,5,10
+2023-10-07,13:00,Quezon City,Delivery,Credit Card,Dinner,Joy Villanueva,Regular,Excellent,1776.35,5,0
+2023-01-19,13:30,Alabang,Delivery,Cash,Lunch,Carlo Cruz,VIP,Excellent,256.09,5,5
+2023-07-09,10:45,Ortigas,Delivery,Credit Card,Lunch,Ana Reyes,Regular,Poor,2068.9,1,15
+2023-10-26,08:30,Makati,Takeout,Debit Card,Dinner,Hana Garcia,New,Good,1789.11,1,0
+2023-10-10,10:00,BGC,Takeout,Maya,Breakfast,Gab Flores,VIP,Good,276.86,8,15
+2023-03-17,12:00,Mandaluyong,Delivery,GCash,Breakfast,Eli Torres,VIP,Excellent,285.31,8,0
+2023-08-09,20:30,Ortigas,Delivery,GCash,Drinks,Joy Villanueva,VIP,Excellent,2467.67,6,5
+2023-03-07,19:15,Alabang,Takeout,Maya,Snacks,Gab Flores,VIP,Poor,985.74,4,5
+2023-01-22,09:00,Mandaluyong,Delivery,Cash,Lunch,Joy Villanueva,Regular,Excellent,976.95,2,0
+2023-06-07,11:45,Makati,Delivery,Cash,Lunch,Diana Lim,New,Excellent,2046.97,2,0
+2023-07-06,18:15,Makati,Takeout,Credit Card,Lunch,Ivan Ramos,Regular,Good,2372.34,9,0
+2023-01-21,19:45,Alabang,Delivery,Maya,Snacks,Joy Villanueva,Regular,Good,2466.12,5,20
+2023-07-03,14:00,BGC,Delivery,Cash,Drinks,Ben Santos,VIP,Good,1903.18,4,5
+2023-04-18,21:00,Alabang,Delivery,Maya,Snacks,Ivan Ramos,New,Excellent,990.55,1,5
+2023-12-16,07:30,Pasig,Takeout,Debit Card,Breakfast,Ivan Ramos,VIP,Excellent,282.07,7,0
+2023-05-08,10:15,Makati,Delivery,GCash,Breakfast,Eli Torres,Regular,Excellent,1960.7,3,10
+2023-12-08,15:45,Ortigas,Takeout,GCash,Lunch,Ana Reyes,Regular,Poor,1431.34,6,0
+2023-02-22,08:30,Pasig,Takeout,GCash,Dinner,Gab Flores,VIP,Excellent,1106.62,5,15
+2023-07-01,10:30,Quezon City,Dine-In,Maya,Lunch,Joy Villanueva,Regular,Average,2273.38,5,0
+2023-10-14,08:00,Mandaluyong,Dine-In,Maya,Dinner,Joy Villanueva,Regular,Average,349.1,5,5
+2023-07-28,10:45,Pasig,Delivery,Credit Card,Snacks,Diana Lim,VIP,Average,1272.15,1,5
+2023-11-14,17:45,Mandaluyong,Takeout,GCash,Breakfast,Ivan Ramos,Regular,Average,107.48,1,15
+2023-03-21,08:00,Alabang,Dine-In,Credit Card,Dinner,Faye Mendoza,New,Excellent,1214.16,3,0
+2023-05-02,20:45,Pasig,Delivery,GCash,Snacks,Carlo Cruz,VIP,Excellent,216.25,4,10
+2023-03-25,16:00,Alabang,Dine-In,Credit Card,Breakfast,Faye Mendoza,New,Good,367.54,5,5
+2023-04-01,17:15,Quezon City,Dine-In,Credit Card,Dinner,Joy Villanueva,Regular,Excellent,364.41,2,0
+2023-07-31,18:15,Makati,Takeout,Debit Card,Lunch,Faye Mendoza,Regular,Good,1651.09,8,15
+2023-01-13,11:45,Quezon City,Takeout,Credit Card,Lunch,Eli Torres,VIP,Good,1885.43,2,0
+2023-04-02,07:30,Makati,Dine-In,Maya,Lunch,Ben Santos,Regular,Average,1491.75,9,10
+2023-06-20,10:45,Alabang,Dine-In,Credit Card,Snacks,Joy Villanueva,VIP,Excellent,2408.46,2,0
+2023-07-30,09:00,Makati,Takeout,GCash,Lunch,Joy Villanueva,VIP,Poor,987.19,9,5
+2023-12-09,15:30,Mandaluyong,Delivery,Credit Card,Drinks,Ben Santos,VIP,Excellent,771.42,7,0
+2023-05-08,08:00,Ortigas,Takeout,Cash,Breakfast,Gab Flores,VIP,Good,2182.01,8,0
+2023-05-17,13:45,Quezon City,Dine-In,GCash,Snacks,Ben Santos,VIP,Good,621.1,2,0
+2023-03-23,07:45,Pasig,Delivery,Cash,Lunch,Faye Mendoza,New,Average,2411.0,7,20
+2023-12-26,12:30,Quezon City,Dine-In,GCash,Breakfast,Eli Torres,VIP,Good,109.41,6,0
+2023-02-25,18:00,Mandaluyong,Delivery,Maya,Dinner,Diana Lim,New,Poor,2427.11,4,0
+2023-07-15,12:00,Makati,Dine-In,Maya,Lunch,Gab Flores,Regular,Poor,184.45,7,0
+2023-01-20,12:15,Mandaluyong,Delivery,Maya,Breakfast,Hana Garcia,VIP,Average,2236.57,4,0
+2023-08-29,18:00,BGC,Delivery,Cash,Drinks,Diana Lim,Regular,Excellent,1357.04,2,20
+2023-04-24,19:30,BGC,Dine-In,Debit Card,Dinner,Ana Reyes,VIP,Average,2482.97,7,15
+2023-04-13,09:00,Pasig,Delivery,GCash,Drinks,Ana Reyes,New,Average,258.59,8,0
+2023-08-24,12:30,Mandaluyong,Takeout,Maya,Breakfast,Ana Reyes,New,Excellent,1420.33,2,10
+2023-06-29,20:15,Alabang,Dine-In,GCash,Drinks,Ana Reyes,New,Excellent,2425.71,5,5
+2023-06-06,20:45,Pasig,Takeout,Cash,Breakfast,Eli Torres,Regular,Excellent,1345.9,1,0
+2023-04-27,18:45,Alabang,Dine-In,Debit Card,Breakfast,Diana Lim,VIP,Excellent,1603.14,7,15
+2023-04-25,17:15,Pasig,Delivery,Cash,Drinks,Ivan Ramos,Regular,Good,1763.71,8,20
+2023-01-13,19:15,BGC,Delivery,GCash,Breakfast,Carlo Cruz,New,Poor,1179.99,6,0
+2023-12-04,08:45,Pasig,Delivery,Debit Card,Lunch,Gab Flores,Regular,Good,1598.69,5,0
+2023-04-09,07:30,BGC,Dine-In,Debit Card,Breakfast,Hana Garcia,New,Good,1494.04,6,0
+2023-07-24,10:00,Makati,Takeout,Cash,Snacks,Faye Mendoza,New,Poor,2260.8,2,5
+2023-06-18,19:15,Alabang,Takeout,Maya,Breakfast,Joy Villanueva,New,Excellent,189.98,1,10
+2023-05-23,21:00,Mandaluyong,Dine-In,GCash,Snacks,Ana Reyes,VIP,Average,759.93,7,0
+2023-02-05,12:30,Pasig,Dine-In,Credit Card,Breakfast,Hana Garcia,VIP,Good,2380.0,7,0
+2023-05-23,15:45,BGC,Takeout,Credit Card,Breakfast,Joy Villanueva,New,Good,2234.44,2,0
+2023-06-29,20:45,Quezon City,Takeout,Cash,Drinks,Carlo Cruz,Regular,Excellent,1182.69,2,5
+2023-11-25,11:00,Alabang,Takeout,GCash,Lunch,Hana Garcia,Regular,Good,1580.72,1,20
+2023-09-18,19:15,Pasig,Takeout,GCash,Lunch,Diana Lim,VIP,Excellent,751.26,8,20
+2023-07-24,11:30,Ortigas,Dine-In,Cash,Dinner,Hana Garcia,New,Average,535.25,8,15
+2023-12-14,20:00,Makati,Dine-In,GCash,Drinks,Ana Reyes,Regular,Excellent,1202.15,1,0
+2023-10-02,20:30,Makati,Delivery,Maya,Drinks,Carlo Cruz,New,Average,935.11,8,5
+2023-06-19,11:00,Quezon City,Takeout,Cash,Lunch,Faye Mendoza,Regular,Excellent,1492.45,9,5
+2023-01-15,19:30,BGC,Delivery,Maya,Drinks,Ivan Ramos,VIP,Excellent,268.12,4,0
+2023-03-01,13:45,Pasig,Dine-In,GCash,Lunch,Ben Santos,New,Good,2438.04,1,20
+2023-05-14,18:45,Alabang,Dine-In,Cash,Drinks,Ana Reyes,New,Excellent,2466.63,1,20
+2023-04-02,21:45,BGC,Delivery,GCash,Breakfast,Joy Villanueva,Regular,Average,1769.55,3,20
+2023-10-25,12:15,Makati,Takeout,Cash,Lunch,Carlo Cruz,Regular,Poor,1377.35,5,0
+2023-05-16,14:45,BGC,Takeout,GCash,Lunch,Diana Lim,Regular,Average,829.06,5,5
+2023-01-20,12:30,Makati,Takeout,Maya,Snacks,Eli Torres,New,Excellent,2049.38,9,0
+2023-02-25,19:00,BGC,Takeout,Maya,Drinks,Carlo Cruz,VIP,Good,1737.05,2,0
+2023-11-02,18:45,Quezon City,Delivery,GCash,Drinks,Joy Villanueva,VIP,Good,473.53,2,20
+2023-08-11,08:45,Mandaluyong,Delivery,Cash,Lunch,Ben Santos,Regular,Average,2284.44,6,15
+2023-06-26,16:15,Quezon City,Dine-In,Credit Card,Breakfast,Ben Santos,VIP,Excellent,2070.54,9,20
+2023-06-10,15:30,Quezon City,Takeout,Maya,Breakfast,Gab Flores,Regular,Good,2378.52,1,20
+2023-08-12,12:00,Mandaluyong,Takeout,Maya,Breakfast,Ivan Ramos,VIP,Good,1836.24,9,10
+2023-11-07,08:30,Mandaluyong,Takeout,Credit Card,Drinks,Joy Villanueva,New,Excellent,1564.46,9,0
+2023-09-19,17:30,Pasig,Delivery,GCash,Snacks,Ben Santos,Regular,Excellent,1092.15,9,0
+2023-03-01,11:45,Alabang,Takeout,Cash,Lunch,Gab Flores,VIP,Good,2337.2,5,10
+2023-07-17,16:45,Alabang,Delivery,GCash,Dinner,Gab Flores,New,Average,2175.87,9,10
+2023-10-23,09:45,Pasig,Takeout,Debit Card,Snacks,Gab Flores,VIP,Poor,189.43,4,15
+2023-04-08,12:45,Quezon City,Takeout,Maya,Dinner,Carlo Cruz,New,Good,143.81,2,5
+2023-05-11,07:30,Quezon City,Dine-In,Debit Card,Snacks,Gab Flores,New,Excellent,991.04,6,15
+2023-01-23,16:45,Makati,Takeout,Maya,Breakfast,Ana Reyes,VIP,Excellent,2041.54,4,5
+2023-12-29,11:00,Makati,Takeout,Maya,Drinks,Joy Villanueva,VIP,Poor,2469.21,6,5
+2023-08-12,08:45,Alabang,Dine-In,Debit Card,Dinner,Ana Reyes,New,Poor,444.01,3,0
+2023-01-01,12:15,Pasig,Delivery,Debit Card,Snacks,Eli Torres,New,Poor,1517.8,6,20
+2023-09-24,07:15,Ortigas,Delivery,GCash,Drinks,Ben Santos,New,Average,1001.76,2,0
+2023-10-03,20:45,Ortigas,Takeout,Debit Card,Dinner,Ivan Ramos,Regular,Excellent,2427.19,2,0
+2023-12-18,07:15,Pasig,Delivery,GCash,Lunch,Gab Flores,New,Average,2117.93,9,5
+2023-12-10,08:15,Makati,Takeout,GCash,Snacks,Diana Lim,Regular,Good,2108.76,7,10
+2023-04-11,19:30,Alabang,Dine-In,GCash,Lunch,Diana Lim,New,Excellent,1214.24,3,20
+2023-07-06,12:45,Alabang,Dine-In,Maya,Breakfast,Ben Santos,Regular,Good,1083.86,1,0
+2023-08-09,16:00,Makati,Takeout,Maya,Lunch,Eli Torres,New,Excellent,741.65,8,0
+2023-02-05,16:15,Ortigas,Dine-In,Debit Card,Lunch,Diana Lim,New,Excellent,216.43,6,0
+2023-12-07,17:45,BGC,Dine-In,Maya,Snacks,Ana Reyes,New,Good,2172.63,7,15
+2023-06-19,12:30,BGC,Takeout,Debit Card,Breakfast,Hana Garcia,VIP,Good,2047.22,9,0
+2023-11-16,14:00,Makati,Takeout,Maya,Lunch,Carlo Cruz,VIP,Average,2499.32,5,0
+2023-06-10,16:15,BGC,Dine-In,Cash,Drinks,Faye Mendoza,New,Excellent,2491.86,1,20
+2023-12-06,15:30,Mandaluyong,Delivery,Cash,Dinner,Diana Lim,Regular,Excellent,1424.14,7,0
+2023-03-05,13:30,Pasig,Delivery,Debit Card,Lunch,Ivan Ramos,Regular,Excellent,1940.95,5,0
+2023-06-03,17:30,Pasig,Takeout,Maya,Breakfast,Gab Flores,New,Excellent,2366.33,3,0
+2023-09-17,10:00,Makati,Takeout,Maya,Lunch,Ivan Ramos,VIP,Excellent,2136.15,9,15
+2023-06-08,07:15,Quezon City,Delivery,GCash,Dinner,Joy Villanueva,Regular,Good,678.58,1,15
+2023-12-08,14:45,Ortigas,Dine-In,Credit Card,Breakfast,Carlo Cruz,VIP,Good,1170.32,1,15
+2023-07-29,21:00,Makati,Delivery,Debit Card,Snacks,Ana Reyes,Regular,Average,392.57,1,5
+2023-06-17,11:30,BGC,Delivery,Credit Card,Breakfast,Eli Torres,New,Poor,2388.8,3,10
+2023-07-26,18:45,Ortigas,Delivery,Credit Card,Snacks,Carlo Cruz,VIP,Good,1546.94,6,15
+2023-12-23,10:30,Quezon City,Delivery,Debit Card,Breakfast,Faye Mendoza,Regular,Excellent,633.32,3,0
+2023-06-01,18:45,BGC,Takeout,Maya,Dinner,Hana Garcia,New,Excellent,1705.52,8,0
+2023-10-11,10:00,Alabang,Takeout,Debit Card,Dinner,Diana Lim,New,Average,1575.87,2,15
+2023-03-07,09:00,Mandaluyong,Dine-In,Credit Card,Breakfast,Eli Torres,New,Good,946.75,9,20
+2023-04-09,14:15,BGC,Dine-In,Maya,Lunch,Eli Torres,VIP,Average,354.81,3,15
+2023-08-04,21:45,Mandaluyong,Dine-In,Cash,Dinner,Diana Lim,VIP,Average,1705.21,5,0
+2023-12-07,08:30,Ortigas,Dine-In,Debit Card,Snacks,Diana Lim,New,Poor,1339.14,8,5
+2023-07-14,17:30,Mandaluyong,Delivery,Debit Card,Snacks,Diana Lim,VIP,Poor,1949.01,2,0
+2023-12-13,18:00,Ortigas,Takeout,Maya,Drinks,Diana Lim,Regular,Good,1338.8,6,0
+2023-03-31,15:30,Ortigas,Takeout,Cash,Snacks,Diana Lim,New,Excellent,2142.28,5,15
+2023-11-12,21:30,Ortigas,Dine-In,Cash,Drinks,Eli Torres,New,Poor,1415.61,9,0
+2023-10-19,20:15,Ortigas,Dine-In,Maya,Breakfast,Ben Santos,VIP,Good,1437.47,5,15
+2023-06-04,18:15,Ortigas,Delivery,GCash,Breakfast,Ben Santos,New,Excellent,2201.5,2,20
+2023-07-27,19:30,BGC,Delivery,Debit Card,Breakfast,Ivan Ramos,Regular,Good,1056.43,5,15
+2023-10-08,15:15,Ortigas,Dine-In,Debit Card,Lunch,Ben Santos,VIP,Good,404.32,4,0
+2023-01-01,08:15,BGC,Takeout,Credit Card,Lunch,Faye Mendoza,VIP,Average,149.65,7,0
+2023-06-05,19:15,Ortigas,Takeout,Maya,Drinks,Ben Santos,New,Good,1907.43,6,15
+2023-05-27,10:45,Mandaluyong,Takeout,Credit Card,Snacks,Eli Torres,New,Excellent,1581.15,2,0
+2023-04-18,07:30,Alabang,Dine-In,Credit Card,Snacks,Diana Lim,New,Poor,1783.87,5,0
+2023-08-09,15:30,Ortigas,Takeout,Cash,Breakfast,Gab Flores,VIP,Average,595.37,7,0
+2023-10-24,14:15,Quezon City,Delivery,Debit Card,Dinner,Gab Flores,New,Good,410.02,7,0
+2023-11-07,16:00,Ortigas,Delivery,Credit Card,Lunch,Faye Mendoza,Regular,Excellent,115.2,5,0
+2023-12-02,08:30,Ortigas,Dine-In,Cash,Lunch,Joy Villanueva,New,Excellent,928.42,9,5
+2023-06-14,13:45,Mandaluyong,Delivery,Maya,Breakfast,Eli Torres,New,Good,1507.6,4,5
+2023-08-27,15:45,Pasig,Dine-In,Credit Card,Lunch,Ana Reyes,VIP,Excellent,1029.23,3,10
+2023-08-15,19:45,Mandaluyong,Takeout,Debit Card,Breakfast,Carlo Cruz,New,Excellent,1138.69,4,20
+2023-08-15,20:00,Quezon City,Takeout,Credit Card,Drinks,Ivan Ramos,VIP,Good,2268.06,5,15
+2023-12-12,09:30,Pasig,Takeout,Maya,Snacks,Ana Reyes,New,Good,922.78,6,20
+2023-04-20,17:00,Makati,Delivery,Credit Card,Dinner,Eli Torres,Regular,Good,1323.85,3,0
+2023-09-19,14:45,Makati,Dine-In,Debit Card,Snacks,Ben Santos,Regular,Excellent,1976.44,2,0
+2023-08-31,17:30,Quezon City,Takeout,Cash,Snacks,Diana Lim,VIP,Good,1039.63,4,5
+2023-03-28,09:15,Mandaluyong,Dine-In,Debit Card,Drinks,Ana Reyes,VIP,Average,1585.45,5,20
+2023-12-04,19:15,BGC,Takeout,Cash,Lunch,Carlo Cruz,New,Excellent,2166.92,4,0
+2023-02-13,13:00,Quezon City,Delivery,GCash,Dinner,Joy Villanueva,New,Excellent,2377.84,3,5
+2023-05-26,20:00,Alabang,Delivery,Debit Card,Lunch,Gab Flores,Regular,Good,435.92,8,0
+2023-09-21,15:15,Pasig,Dine-In,Debit Card,Snacks,Joy Villanueva,New,Poor,2322.34,4,20
+2023-12-06,11:15,Pasig,Delivery,Maya,Breakfast,Carlo Cruz,Regular,Good,1270.92,2,5
+2023-11-21,09:30,Ortigas,Delivery,Credit Card,Snacks,Diana Lim,VIP,Excellent,704.95,2,15
+2023-11-14,21:15,Makati,Dine-In,Cash,Lunch,Ben Santos,New,Excellent,1191.11,1,15
+2023-06-21,12:30,Pasig,Takeout,Cash,Snacks,Carlo Cruz,VIP,Average,2451.68,4,10
+2023-02-17,20:00,Quezon City,Delivery,Maya,Breakfast,Ivan Ramos,New,Excellent,1272.14,9,10
+2023-05-01,11:15,Pasig,Dine-In,Maya,Drinks,Carlo Cruz,Regular,Good,875.58,7,5
+2023-12-11,17:30,Quezon City,Delivery,Credit Card,Lunch,Eli Torres,VIP,Good,1612.83,7,0
+2023-06-08,09:30,BGC,Delivery,Credit Card,Snacks,Ben Santos,VIP,Excellent,661.15,7,15
+2023-04-26,16:00,Ortigas,Delivery,Debit Card,Lunch,Diana Lim,New,Average,263.59,8,0
+2023-04-12,15:15,Makati,Delivery,GCash,Drinks,Gab Flores,VIP,Good,391.89,1,0
+2023-03-17,16:15,Pasig,Dine-In,Credit Card,Snacks,Gab Flores,Regular,Good,389.87,8,5
+2023-01-13,09:30,Quezon City,Dine-In,Maya,Snacks,Carlo Cruz,VIP,Excellent,447.6,4,0
+2023-01-24,20:00,Mandaluyong,Dine-In,Credit Card,Lunch,Eli Torres,VIP,Excellent,415.96,4,15
+2023-05-06,20:00,Makati,Delivery,Cash,Lunch,Ana Reyes,New,Good,1630.92,4,0
+2023-09-01,08:00,BGC,Delivery,GCash,Breakfast,Joy Villanueva,VIP,Good,520.15,6,10
+2023-11-09,17:30,Quezon City,Delivery,Debit Card,Drinks,Joy Villanueva,New,Excellent,916.51,7,0
+2023-02-07,17:15,Alabang,Dine-In,Cash,Breakfast,Joy Villanueva,New,Excellent,2250.23,6,0
+2023-08-22,19:45,Alabang,Delivery,Cash,Snacks,Ana Reyes,VIP,Excellent,1226.99,1,0
+2023-08-01,16:00,Ortigas,Takeout,GCash,Lunch,Eli Torres,Regular,Poor,1695.49,8,15
+2023-11-19,14:30,Ortigas,Delivery,Debit Card,Snacks,Joy Villanueva,New,Average,497.01,7,15
+2023-10-22,17:30,BGC,Takeout,Maya,Snacks,Ivan Ramos,VIP,Poor,545.34,6,0
+2023-04-10,14:15,BGC,Delivery,Debit Card,Dinner,Ana Reyes,New,Excellent,178.9,6,5
+2023-12-23,19:45,Ortigas,Dine-In,Credit Card,Dinner,Ana Reyes,Regular,Poor,488.82,5,0
+2023-07-16,11:45,Pasig,Delivery,Cash,Snacks,Diana Lim,Regular,Excellent,754.19,6,5
+2023-09-11,08:00,Pasig,Takeout,Credit Card,Lunch,Diana Lim,New,Good,508.37,9,5
+2023-07-24,09:45,Quezon City,Takeout,Maya,Snacks,Ben Santos,Regular,Average,294.66,9,0
+2023-05-05,13:45,Mandaluyong,Delivery,Credit Card,Dinner,Ivan Ramos,VIP,Excellent,371.94,8,0
+2023-03-17,14:15,Quezon City,Takeout,Debit Card,Lunch,Ivan Ramos,VIP,Good,1195.08,9,10
+2023-12-02,12:15,Mandaluyong,Takeout,Credit Card,Snacks,Ben Santos,New,Excellent,579.33,8,15
+2023-12-19,12:30,BGC,Dine-In,Maya,Drinks,Ivan Ramos,Regular,Excellent,961.53,8,15
+2023-01-03,18:30,Makati,Delivery,Maya,Drinks,Faye Mendoza,VIP,Good,1298.27,1,0
+2023-02-24,13:15,Quezon City,Delivery,Maya,Snacks,Hana Garcia,VIP,Good,1750.76,5,20
+2023-08-06,19:30,Quezon City,Delivery,Debit Card,Lunch,Joy Villanueva,VIP,Average,175.14,4,20
+2023-04-23,15:00,Mandaluyong,Takeout,Maya,Snacks,Diana Lim,New,Good,2014.57,2,20
+2023-04-01,12:15,BGC,Delivery,Cash,Snacks,Ben Santos,New,Good,1599.52,8,10
+2023-12-23,14:00,BGC,Delivery,Maya,Dinner,Ben Santos,VIP,Excellent,277.86,3,15
+2023-09-23,11:45,Alabang,Dine-In,Credit Card,Drinks,Ivan Ramos,VIP,Excellent,2194.06,4,0
+2023-08-26,10:15,Mandaluyong,Dine-In,Credit Card,Dinner,Ana Reyes,Regular,Poor,2308.51,7,15
+2023-01-26,08:00,BGC,Dine-In,Credit Card,Dinner,Gab Flores,Regular,Excellent,227.81,9,5
+2023-10-13,11:45,Ortigas,Takeout,Debit Card,Snacks,Carlo Cruz,Regular,Good,750.04,2,0
+2023-05-08,20:45,Pasig,Delivery,Credit Card,Dinner,Carlo Cruz,New,Excellent,2031.01,3,0
+2023-03-04,10:15,Alabang,Dine-In,Debit Card,Drinks,Ben Santos,VIP,Good,1890.79,4,15
+2023-08-22,20:30,Ortigas,Dine-In,Debit Card,Dinner,Joy Villanueva,New,Good,526.54,1,0
+2023-03-10,21:30,Makati,Dine-In,Maya,Drinks,Faye Mendoza,VIP,Excellent,586.63,7,10
+2023-08-26,10:15,Quezon City,Delivery,Cash,Dinner,Joy Villanueva,Regular,Excellent,976.54,2,20
+2023-12-08,14:45,Alabang,Delivery,Maya,Drinks,Ben Santos,Regular,Good,1252.55,5,10
+2023-09-29,14:30,Makati,Delivery,Maya,Dinner,Joy Villanueva,Regular,Excellent,1576.18,1,10
+2023-10-14,14:00,Quezon City,Takeout,Debit Card,Dinner,Diana Lim,Regular,Excellent,972.77,3,5
+2023-11-01,08:45,Pasig,Takeout,Debit Card,Lunch,Joy Villanueva,VIP,Good,1199.33,2,10
+2023-06-12,15:45,BGC,Dine-In,Credit Card,Drinks,Ivan Ramos,Regular,Excellent,1888.88,1,0
+2023-08-15,10:15,Ortigas,Delivery,Credit Card,Drinks,Ivan Ramos,VIP,Average,168.77,7,5
+2023-11-10,16:30,Mandaluyong,Dine-In,Maya,Drinks,Faye Mendoza,VIP,Good,690.9,5,0
+2023-09-16,07:00,Ortigas,Delivery,GCash,Breakfast,Diana Lim,New,Excellent,1806.31,1,10
+2023-08-07,11:45,Pasig,Delivery,GCash,Dinner,Gab Flores,Regular,Good,2246.4,6,10
+2023-10-08,16:45,Makati,Delivery,Credit Card,Drinks,Ana Reyes,Regular,Good,1318.26,5,0
+2023-08-17,11:00,Mandaluyong,Takeout,GCash,Breakfast,Diana Lim,New,Excellent,1367.71,3,10
+2023-03-23,20:00,BGC,Takeout,Credit Card,Lunch,Eli Torres,VIP,Good,339.36,7,0
+2023-09-01,13:15,Pasig,Delivery,Debit Card,Drinks,Hana Garcia,Regular,Excellent,1162.74,9,5
+2023-08-19,21:30,Mandaluyong,Dine-In,Maya,Drinks,Ben Santos,VIP,Excellent,1368.93,9,0
+2023-05-13,18:30,Pasig,Delivery,Cash,Breakfast,Eli Torres,New,Excellent,666.78,9,0
+2023-05-07,19:45,Pasig,Delivery,Maya,Dinner,Faye Mendoza,VIP,Excellent,731.57,2,0
+2023-11-23,12:00,BGC,Dine-In,Credit Card,Lunch,Eli Torres,Regular,Excellent,993.03,3,0
+2023-05-22,13:00,Alabang,Delivery,Credit Card,Drinks,Ivan Ramos,VIP,Good,128.57,7,10
+2023-09-24,16:15,Quezon City,Dine-In,Maya,Dinner,Joy Villanueva,VIP,Good,859.43,5,20
+2023-09-06,12:30,Mandaluyong,Takeout,Credit Card,Lunch,Ana Reyes,Regular,Good,591.7,2,20
+2023-11-17,08:45,BGC,Takeout,GCash,Snacks,Carlo Cruz,Regular,Average,872.54,3,5
+2023-05-03,15:45,Pasig,Dine-In,GCash,Snacks,Ben Santos,VIP,Average,369.82,6,15
+2023-05-21,19:30,BGC,Takeout,Credit Card,Lunch,Carlo Cruz,VIP,Good,2235.08,7,5
+2023-08-14,20:00,Alabang,Takeout,Credit Card,Breakfast,Joy Villanueva,New,Good,1516.49,9,15
+2023-02-09,09:00,Quezon City,Dine-In,GCash,Lunch,Ivan Ramos,Regular,Excellent,1723.43,1,20
+2023-05-27,13:30,Ortigas,Takeout,Credit Card,Lunch,Ivan Ramos,VIP,Average,1989.79,7,20
+2023-05-01,19:30,Mandaluyong,Delivery,Credit Card,Breakfast,Joy Villanueva,Regular,Excellent,1286.23,8,0
+2023-05-20,15:30,Quezon City,Delivery,Maya,Breakfast,Ben Santos,New,Excellent,290.35,3,0
+2023-06-21,19:15,Makati,Dine-In,Cash,Dinner,Carlo Cruz,VIP,Good,1379.8,4,0
+2023-06-13,10:45,Mandaluyong,Takeout,GCash,Dinner,Diana Lim,VIP,Excellent,1500.16,6,5
+2023-10-04,15:00,Quezon City,Delivery,Maya,Breakfast,Ivan Ramos,VIP,Excellent,1883.96,7,10
+2023-02-11,07:00,Pasig,Delivery,Cash,Snacks,Carlo Cruz,Regular,Good,1124.62,4,15
+2023-03-12,09:30,Mandaluyong,Takeout,Credit Card,Snacks,Gab Flores,New,Good,388.74,8,10
+2023-03-19,19:45,Mandaluyong,Takeout,Credit Card,Lunch,Carlo Cruz,Regular,Good,766.74,5,0
+2023-04-29,15:45,BGC,Delivery,Maya,Drinks,Gab Flores,VIP,Average,958.66,1,15
+2023-07-16,09:15,Pasig,Delivery,Credit Card,Lunch,Gab Flores,New,Excellent,1643.12,4,5
+2023-12-22,12:30,Makati,Dine-In,Debit Card,Lunch,Ivan Ramos,VIP,Excellent,1461.28,3,0
+2023-03-20,09:45,Ortigas,Dine-In,Maya,Drinks,Ben Santos,VIP,Good,941.75,9,10
+2023-12-28,16:30,Alabang,Delivery,Cash,Breakfast,Faye Mendoza,Regular,Excellent,2467.37,8,0
+2023-04-20,16:30,Quezon City,Dine-In,Maya,Snacks,Ivan Ramos,VIP,Good,1545.98,1,5
+2023-02-02,15:45,BGC,Delivery,GCash,Lunch,Ben Santos,New,Excellent,654.09,6,20
+2023-08-01,18:30,Quezon City,Delivery,Maya,Drinks,Ben Santos,VIP,Good,326.31,9,20
+2023-07-28,14:00,Makati,Dine-In,Credit Card,Dinner,Eli Torres,VIP,Good,449.92,7,5
+2023-06-19,12:30,Makati,Dine-In,Credit Card,Lunch,Joy Villanueva,Regular,Good,675.22,4,5
+2023-10-05,17:00,Mandaluyong,Takeout,Debit Card,Snacks,Joy Villanueva,New,Good,468.85,1,5
+2023-08-27,13:30,Alabang,Takeout,Debit Card,Breakfast,Joy Villanueva,Regular,Good,531.49,2,15
+2023-08-01,19:00,Makati,Takeout,Debit Card,Lunch,Hana Garcia,VIP,Excellent,769.93,5,5
+2023-02-01,16:45,Quezon City,Delivery,Cash,Lunch,Ivan Ramos,Regular,Excellent,499.56,5,10
+2023-04-16,11:15,Pasig,Dine-In,Debit Card,Drinks,Ben Santos,Regular,Excellent,2250.17,8,0
+2023-08-04,18:00,Pasig,Delivery,Cash,Dinner,Eli Torres,Regular,Good,274.17,6,15
+2023-07-19,16:45,Mandaluyong,Dine-In,Debit Card,Dinner,Gab Flores,Regular,Excellent,1349.32,8,5
+2023-10-27,09:45,Ortigas,Delivery,Cash,Breakfast,Faye Mendoza,VIP,Good,1073.16,2,0
+2023-12-23,09:15,Quezon City,Takeout,Maya,Snacks,Faye Mendoza,VIP,Excellent,2457.36,3,0
+2023-01-11,07:00,Quezon City,Takeout,Maya,Breakfast,Gab Flores,New,Good,351.13,6,0
+2023-10-22,10:00,Makati,Takeout,Credit Card,Lunch,Carlo Cruz,Regular,Average,1042.81,3,20
+2023-07-14,14:30,Alabang,Delivery,Cash,Lunch,Carlo Cruz,Regular,Excellent,2426.12,6,0
+2023-09-02,13:15,Quezon City,Dine-In,GCash,Dinner,Joy Villanueva,New,Excellent,2174.53,6,0
+2023-01-04,13:15,BGC,Dine-In,Credit Card,Snacks,Ivan Ramos,Regular,Excellent,2057.31,2,20
+2023-06-30,13:45,Ortigas,Takeout,Maya,Drinks,Hana Garcia,New,Good,704.12,7,15
+2023-06-02,20:00,Makati,Takeout,Cash,Snacks,Eli Torres,VIP,Good,493.55,2,15
+2023-07-19,18:15,BGC,Takeout,Debit Card,Lunch,Faye Mendoza,New,Excellent,1698.12,6,15
+2023-08-03,15:15,Mandaluyong,Takeout,GCash,Drinks,Joy Villanueva,Regular,Good,2329.09,1,0
+2023-10-03,15:30,Pasig,Dine-In,Maya,Snacks,Ana Reyes,New,Excellent,1427.37,3,0
+2023-10-07,17:45,Mandaluyong,Delivery,Credit Card,Snacks,Joy Villanueva,VIP,Good,1463.3,2,0
+2023-11-05,15:45,Pasig,Delivery,Cash,Drinks,Ana Reyes,Regular,Good,757.55,7,10
+2023-04-23,12:15,Mandaluyong,Delivery,GCash,Lunch,Diana Lim,VIP,Good,1942.17,4,5
+2023-09-07,14:30,Quezon City,Delivery,Cash,Snacks,Ben Santos,VIP,Excellent,532.65,8,15
+2023-04-23,15:30,BGC,Takeout,Debit Card,Drinks,Gab Flores,New,Average,863.3,6,0
+2023-05-20,17:30,Pasig,Takeout,Credit Card,Lunch,Ben Santos,VIP,Good,1109.56,4,0
+2023-08-12,16:45,Makati,Takeout,Cash,Drinks,Joy Villanueva,Regular,Excellent,1308.42,5,0
+2023-09-06,10:15,BGC,Delivery,Maya,Drinks,Ben Santos,VIP,Excellent,666.63,9,5
+2023-01-15,11:30,Makati,Takeout,Credit Card,Snacks,Eli Torres,VIP,Good,357.91,7,0
+2023-07-19,10:30,BGC,Takeout,Maya,Lunch,Diana Lim,New,Average,1557.7,9,0
+2023-06-22,19:30,BGC,Dine-In,Cash,Snacks,Hana Garcia,VIP,Average,778.49,7,0
+2023-12-09,18:15,Mandaluyong,Dine-In,Credit Card,Breakfast,Diana Lim,New,Good,1486.6,1,10
+2023-12-14,18:45,Pasig,Takeout,Maya,Breakfast,Faye Mendoza,New,Average,453.56,8,10
+2023-07-27,12:45,Pasig,Dine-In,Debit Card,Lunch,Eli Torres,Regular,Excellent,1244.36,4,0
+2023-03-26,12:30,Alabang,Dine-In,Debit Card,Drinks,Ben Santos,Regular,Excellent,1368.87,3,0
+2023-08-28,11:00,BGC,Takeout,Cash,Snacks,Hana Garcia,Regular,Poor,205.41,7,15
+2023-03-07,16:45,Quezon City,Takeout,Credit Card,Snacks,Ben Santos,Regular,Average,894.58,3,0
+2023-11-15,21:45,Quezon City,Takeout,GCash,Lunch,Ivan Ramos,New,Good,405.28,8,10
+2023-10-01,20:30,Makati,Takeout,Credit Card,Lunch,Ivan Ramos,VIP,Average,233.37,6,5
+2023-01-14,19:15,Makati,Delivery,Debit Card,Breakfast,Carlo Cruz,Regular,Poor,2475.7,5,0
+2023-07-21,11:00,Mandaluyong,Delivery,Maya,Dinner,Diana Lim,Regular,Average,860.1,4,10
+2023-10-31,11:00,BGC,Takeout,GCash,Lunch,Hana Garcia,Regular,Average,2039.9,8,10
+2023-10-16,12:45,Makati,Dine-In,Cash,Dinner,Ivan Ramos,VIP,Average,696.23,8,15
+2023-12-06,17:30,Makati,Takeout,GCash,Lunch,Carlo Cruz,Regular,Excellent,1729.24,1,0
+2023-01-14,18:45,Ortigas,Takeout,Cash,Drinks,Eli Torres,VIP,Average,1919.75,9,15
+2023-02-12,10:15,BGC,Dine-In,GCash,Drinks,Hana Garcia,New,Excellent,1521.45,5,0
+2023-11-26,20:30,Mandaluyong,Delivery,Cash,Breakfast,Carlo Cruz,New,Average,1221.21,4,15
+2023-08-08,21:30,Makati,Takeout,Cash,Breakfast,Gab Flores,New,Good,1076.66,6,0
+2023-03-11,09:00,Mandaluyong,Takeout,GCash,Dinner,Hana Garcia,VIP,Good,924.26,6,5
+2023-08-25,16:15,Pasig,Delivery,GCash,Lunch,Joy Villanueva,Regular,Good,2329.46,2,5
+2023-04-04,10:00,Mandaluyong,Delivery,Cash,Snacks,Carlo Cruz,Regular,Excellent,2090.1,8,0
+2023-01-26,17:15,Quezon City,Dine-In,Debit Card,Breakfast,Ben Santos,Regular,Excellent,2415.37,7,0
+2023-05-14,17:15,Quezon City,Delivery,GCash,Snacks,Joy Villanueva,Regular,Poor,380.8,1,20
+2023-07-14,07:00,Mandaluyong,Delivery,Credit Card,Snacks,Gab Flores,Regular,Poor,1848.7,5,10
+2023-06-17,13:30,Quezon City,Delivery,Maya,Lunch,Ivan Ramos,VIP,Excellent,2350.78,6,10
+2023-04-19,18:45,Pasig,Dine-In,Cash,Dinner,Ana Reyes,New,Poor,518.58,4,0
+2023-08-21,08:15,BGC,Delivery,Cash,Lunch,Carlo Cruz,Regular,Average,240.92,2,15
+2023-06-17,07:15,Quezon City,Delivery,Maya,Breakfast,Eli Torres,New,Good,1873.51,4,0
+2023-06-22,13:45,Quezon City,Dine-In,Debit Card,Snacks,Carlo Cruz,VIP,Excellent,1470.22,1,0
+2023-07-14,14:15,Mandaluyong,Delivery,Maya,Lunch,Ana Reyes,VIP,Poor,2117.23,7,15
+2023-05-23,19:30,Pasig,Delivery,GCash,Lunch,Gab Flores,Regular,Good,418.25,2,15
+2023-08-04,12:30,Alabang,Dine-In,Maya,Lunch,Gab Flores,VIP,Average,2004.55,2,0
+2023-05-10,17:00,Alabang,Takeout,Cash,Breakfast,Joy Villanueva,New,Average,567.94,9,0
+2023-02-11,21:00,Alabang,Dine-In,Maya,Dinner,Hana Garcia,Regular,Average,476.05,5,10
+2023-08-29,17:15,Alabang,Delivery,Credit Card,Lunch,Eli Torres,Regular,Good,477.52,2,0
+2023-01-10,15:00,BGC,Delivery,GCash,Breakfast,Joy Villanueva,New,Excellent,2051.27,9,0
+2023-10-04,21:15,Mandaluyong,Delivery,Maya,Snacks,Eli Torres,Regular,Excellent,1689.78,9,0
+2023-01-27,13:15,Mandaluyong,Dine-In,Cash,Drinks,Eli Torres,Regular,Excellent,1345.82,1,10
+2023-06-29,21:00,Ortigas,Delivery,GCash,Breakfast,Ana Reyes,New,Excellent,948.37,3,0
+2023-04-25,20:45,Pasig,Delivery,Cash,Drinks,Joy Villanueva,Regular,Good,2202.83,4,0
+2023-11-29,19:45,Alabang,Dine-In,Debit Card,Lunch,Eli Torres,Regular,Good,1029.72,7,20
+2023-02-05,09:30,BGC,Takeout,Credit Card,Lunch,Faye Mendoza,New,Average,2056.17,4,20
+2023-11-30,21:00,Pasig,Takeout,Debit Card,Breakfast,Ana Reyes,VIP,Excellent,1142.71,2,0
+2023-01-21,07:30,Alabang,Delivery,Credit Card,Drinks,Gab Flores,New,Good,992.21,7,20
+2023-01-16,16:00,BGC,Dine-In,Maya,Lunch,Ana Reyes,Regular,Excellent,1199.69,6,10
+2023-05-07,21:30,Pasig,Delivery,GCash,Snacks,Ben Santos,New,Excellent,809.33,3,0
+2023-04-13,11:45,Mandaluyong,Dine-In,Maya,Dinner,Ben Santos,Regular,Excellent,1889.21,6,15
+2023-01-11,17:45,Mandaluyong,Dine-In,Credit Card,Dinner,Eli Torres,Regular,Good,1296.58,6,0
+2023-11-15,21:15,Makati,Takeout,Credit Card,Lunch,Joy Villanueva,New,Excellent,641.95,5,0
+2023-03-20,20:45,Quezon City,Takeout,Credit Card,Drinks,Gab Flores,Regular,Good,2256.97,4,10
+2023-05-03,11:15,Alabang,Dine-In,Cash,Lunch,Ana Reyes,VIP,Excellent,1009.02,1,20
+2023-03-06,19:00,Ortigas,Delivery,GCash,Drinks,Joy Villanueva,Regular,Average,1395.4,6,15
+2023-08-31,12:15,Pasig,Takeout,Maya,Snacks,Ana Reyes,New,Average,2273.66,2,10
+2023-12-09,18:45,Ortigas,Delivery,Maya,Drinks,Ana Reyes,VIP,Poor,1590.66,3,0
+2023-02-28,17:30,Makati,Takeout,Debit Card,Lunch,Faye Mendoza,VIP,Average,362.89,8,5
+2023-10-16,18:15,Quezon City,Takeout,Credit Card,Snacks,Ben Santos,Regular,Poor,2354.39,6,0
+2023-04-22,07:30,Pasig,Delivery,Credit Card,Breakfast,Ana Reyes,New,Average,1599.05,3,5
+2023-08-27,19:30,BGC,Takeout,Credit Card,Dinner,Faye Mendoza,Regular,Good,890.47,7,10
+2023-12-25,16:15,Alabang,Takeout,Maya,Lunch,Ben Santos,Regular,Excellent,417.04,4,10
+2023-05-12,09:45,Quezon City,Delivery,Debit Card,Lunch,Faye Mendoza,New,Excellent,2001.54,9,10
+2023-07-08,20:45,Mandaluyong,Takeout,Cash,Lunch,Joy Villanueva,New,Excellent,1580.58,5,5
+2023-03-27,15:30,Makati,Takeout,GCash,Snacks,Hana Garcia,Regular,Good,1370.98,3,10
+2023-11-07,08:45,Quezon City,Takeout,Cash,Breakfast,Ben Santos,VIP,Good,2243.22,2,0
+2023-11-07,17:00,Alabang,Delivery,Maya,Drinks,Ivan Ramos,Regular,Average,1988.41,2,10
+2023-02-28,09:15,Quezon City,Dine-In,Credit Card,Breakfast,Hana Garcia,VIP,Poor,447.05,3,0
+2023-03-25,14:30,Alabang,Delivery,GCash,Snacks,Joy Villanueva,Regular,Good,834.37,2,20
+2023-06-09,21:15,Mandaluyong,Dine-In,Maya,Lunch,Ana Reyes,New,Good,681.34,4,5
+2023-02-25,07:30,Pasig,Takeout,Maya,Dinner,Gab Flores,VIP,Poor,1880.35,2,0
+2023-10-24,13:15,BGC,Dine-In,Maya,Lunch,Joy Villanueva,New,Excellent,161.15,9,10
+2023-01-14,14:30,Mandaluyong,Delivery,GCash,Drinks,Faye Mendoza,New,Average,1459.13,2,0
+2023-06-09,12:30,BGC,Delivery,GCash,Dinner,Faye Mendoza,New,Excellent,1925.15,9,0
+2023-10-22,16:00,Pasig,Takeout,Debit Card,Lunch,Faye Mendoza,New,Good,2201.77,6,15
+2023-12-13,11:30,Quezon City,Dine-In,Debit Card,Dinner,Faye Mendoza,New,Excellent,907.84,1,20
+2023-07-12,18:15,BGC,Takeout,Cash,Breakfast,Joy Villanueva,Regular,Average,2067.44,4,15
+2023-07-23,07:00,Makati,Takeout,GCash,Snacks,Gab Flores,VIP,Good,347.73,1,10
+2023-04-12,14:30,Makati,Delivery,GCash,Lunch,Carlo Cruz,Regular,Excellent,2128.41,6,20
+2023-02-08,09:45,Alabang,Dine-In,GCash,Drinks,Faye Mendoza,Regular,Excellent,388.52,4,20
+2023-10-31,17:30,Mandaluyong,Dine-In,Debit Card,Breakfast,Carlo Cruz,Regular,Good,1041.44,3,0
+2023-12-20,18:00,Pasig,Dine-In,Maya,Lunch,Gab Flores,New,Poor,2009.45,3,20
+2023-11-18,17:30,Alabang,Dine-In,Credit Card,Breakfast,Gab Flores,Regular,Average,442.8,9,5
+2023-05-05,12:15,Mandaluyong,Takeout,Debit Card,Drinks,Hana Garcia,VIP,Good,634.79,6,0
+2023-02-22,10:15,Mandaluyong,Takeout,GCash,Lunch,Ben Santos,Regular,Excellent,1827.85,9,0
+2023-12-23,14:15,Alabang,Delivery,Debit Card,Drinks,Ivan Ramos,New,Good,1822.49,5,0
+2023-06-04,14:30,Ortigas,Takeout,Cash,Dinner,Eli Torres,VIP,Good,1631.58,2,5
+2023-12-17,13:45,Mandaluyong,Takeout,GCash,Drinks,Ivan Ramos,VIP,Average,1759.36,8,15
+2023-11-04,19:15,Ortigas,Delivery,Cash,Dinner,Joy Villanueva,VIP,Excellent,1393.39,5,0
+2023-03-03,19:15,Makati,Delivery,GCash,Lunch,Eli Torres,VIP,Good,689.35,2,20
+2023-10-17,17:00,Makati,Delivery,Debit Card,Dinner,Gab Flores,Regular,Good,916.58,4,5
+2023-01-22,15:45,Mandaluyong,Takeout,Maya,Lunch,Ivan Ramos,New,Poor,519.47,9,0
+2023-06-27,15:30,Makati,Takeout,Credit Card,Lunch,Diana Lim,VIP,Poor,2278.45,4,10
+2023-09-30,08:00,Pasig,Delivery,Cash,Snacks,Ben Santos,VIP,Average,1491.81,4,0
+2023-08-08,07:15,Ortigas,Delivery,Debit Card,Lunch,Ivan Ramos,New,Good,1050.06,2,20
+2023-12-05,16:15,Ortigas,Delivery,Maya,Dinner,Ben Santos,Regular,Excellent,1198.05,6,5
+2023-07-09,09:30,Mandaluyong,Takeout,Debit Card,Snacks,Carlo Cruz,VIP,Average,2372.43,2,5
+2023-02-05,20:45,Makati,Takeout,Cash,Snacks,Joy Villanueva,Regular,Good,451.11,7,0
+2023-09-17,08:15,BGC,Dine-In,Credit Card,Lunch,Ben Santos,Regular,Excellent,1498.68,3,0
+2023-11-28,18:45,Alabang,Takeout,Debit Card,Drinks,Carlo Cruz,Regular,Excellent,1304.25,3,5
+2023-06-24,08:45,Alabang,Takeout,GCash,Drinks,Faye Mendoza,Regular,Average,1559.72,5,0
+2023-01-07,19:00,Ortigas,Takeout,Maya,Snacks,Carlo Cruz,VIP,Excellent,123.83,3,0
+2023-08-04,14:15,Mandaluyong,Delivery,Debit Card,Lunch,Joy Villanueva,VIP,Good,2190.54,2,20
+2023-09-08,15:45,Mandaluyong,Takeout,Maya,Drinks,Hana Garcia,Regular,Good,2335.73,9,0
+2023-02-24,14:00,Pasig,Delivery,GCash,Lunch,Faye Mendoza,Regular,Excellent,1447.62,2,20
+2023-08-10,15:45,Quezon City,Dine-In,Credit Card,Lunch,Gab Flores,New,Excellent,1765.89,2,0
+2023-07-05,17:30,Quezon City,Dine-In,Credit Card,Snacks,Ana Reyes,New,Average,2312.45,8,20
+2023-11-22,18:00,Ortigas,Delivery,GCash,Snacks,Carlo Cruz,New,Average,1791.52,9,10
+2023-08-24,13:30,Alabang,Delivery,Maya,Breakfast,Carlo Cruz,VIP,Excellent,449.14,7,0
+2023-12-29,20:00,Pasig,Delivery,Debit Card,Drinks,Ben Santos,New,Average,1474.62,3,0
+2023-03-20,18:15,Pasig,Takeout,GCash,Drinks,Gab Flores,VIP,Average,1548.25,9,0
+2023-08-11,16:00,Pasig,Dine-In,Cash,Drinks,Ivan Ramos,VIP,Good,1106.4,3,0
+2023-04-01,07:45,Ortigas,Delivery,Maya,Dinner,Diana Lim,VIP,Good,1862.2,5,0
+2023-09-25,12:00,Quezon City,Takeout,Credit Card,Lunch,Eli Torres,VIP,Poor,2341.17,9,10
+2023-11-30,15:00,Alabang,Dine-In,GCash,Snacks,Carlo Cruz,New,Good,2319.88,3,0
+2023-05-19,21:00,Pasig,Takeout,Credit Card,Drinks,Ivan Ramos,Regular,Excellent,1171.03,7,15
+2023-11-12,21:45,Alabang,Dine-In,Maya,Breakfast,Diana Lim,Regular,Poor,354.04,1,0
+2023-10-03,07:30,Makati,Takeout,Credit Card,Drinks,Eli Torres,Regular,Good,2463.32,4,0
+2023-09-05,13:15,Mandaluyong,Dine-In,GCash,Lunch,Ana Reyes,New,Excellent,2110.13,4,15
+2023-08-27,19:15,Mandaluyong,Dine-In,Maya,Lunch,Ben Santos,Regular,Good,381.68,7,0
+2023-08-12,19:45,Alabang,Takeout,Cash,Snacks,Ivan Ramos,New,Good,2308.44,8,0
+2023-10-31,12:45,BGC,Delivery,GCash,Dinner,Ben Santos,New,Average,2185.15,1,20
+2023-05-18,14:45,BGC,Dine-In,Debit Card,Snacks,Eli Torres,New,Good,1335.59,5,5
+2023-06-15,13:00,Ortigas,Delivery,GCash,Drinks,Hana Garcia,Regular,Excellent,1510.89,7,0
+2023-05-06,17:15,Ortigas,Takeout,Maya,Breakfast,Carlo Cruz,Regular,Good,1045.59,4,5
+2023-02-14,17:30,Mandaluyong,Delivery,GCash,Snacks,Faye Mendoza,Regular,Good,212.52,4,15
+2023-05-23,08:15,Makati,Delivery,Cash,Dinner,Diana Lim,VIP,Excellent,891.18,4,0
+2023-08-19,15:45,Quezon City,Delivery,Cash,Snacks,Gab Flores,New,Good,2022.91,6,10
+2023-05-05,15:15,Quezon City,Delivery,Debit Card,Lunch,Joy Villanueva,VIP,Average,91.21,7,0
+2023-08-26,18:15,Ortigas,Delivery,Credit Card,Drinks,Carlo Cruz,New,Excellent,887.07,2,10
+2023-10-19,20:00,Makati,Dine-In,Maya,Drinks,Faye Mendoza,Regular,Good,1043.57,5,15
+2023-11-09,19:00,Ortigas,Dine-In,Maya,Drinks,Joy Villanueva,New,Excellent,1380.5,4,0
+2023-12-09,11:45,Quezon City,Dine-In,Credit Card,Drinks,Ivan Ramos,New,Excellent,2306.05,3,15
+2023-07-14,17:45,Alabang,Takeout,Cash,Drinks,Joy Villanueva,VIP,Excellent,918.16,7,0
+2023-06-22,15:45,Ortigas,Delivery,Cash,Drinks,Ana Reyes,New,Excellent,919.63,6,0
+2023-01-15,20:15,Pasig,Dine-In,GCash,Breakfast,Carlo Cruz,Regular,Average,1864.75,7,0
+2023-09-11,10:45,Alabang,Takeout,Debit Card,Dinner,Ben Santos,New,Excellent,1174.37,5,15
+2023-06-16,12:15,Ortigas,Dine-In,Debit Card,Drinks,Hana Garcia,New,Good,623.54,6,5
+2023-04-04,11:15,Mandaluyong,Dine-In,Debit Card,Dinner,Gab Flores,New,Excellent,1174.9,5,0
+2023-09-07,21:00,Ortigas,Delivery,GCash,Drinks,Ben Santos,VIP,Poor,420.87,7,0
+2023-04-19,07:45,Mandaluyong,Takeout,Debit Card,Snacks,Faye Mendoza,New,Good,506.86,2,0
+2023-07-01,16:00,Makati,Delivery,Credit Card,Drinks,Carlo Cruz,New,Good,1286.05,5,20
+2023-05-13,10:15,Quezon City,Delivery,GCash,Lunch,Hana Garcia,VIP,Excellent,1093.8,6,10
+2023-06-24,08:00,Alabang,Dine-In,Credit Card,Breakfast,Joy Villanueva,VIP,Good,2293.93,6,20
+2023-05-24,16:00,Alabang,Delivery,GCash,Snacks,Carlo Cruz,VIP,Excellent,956.99,5,0
+2023-11-02,14:00,BGC,Takeout,Debit Card,Snacks,Joy Villanueva,VIP,Poor,1485.02,7,10
+2023-12-26,10:00,BGC,Delivery,Credit Card,Lunch,Ivan Ramos,Regular,Good,1610.08,8,10
+2023-05-22,13:45,Quezon City,Delivery,Credit Card,Drinks,Ana Reyes,Regular,Good,111.69,7,15
+2023-10-12,10:15,BGC,Delivery,Credit Card,Breakfast,Eli Torres,New,Good,1685.76,5,0
+2023-01-06,19:00,Alabang,Dine-In,GCash,Snacks,Carlo Cruz,Regular,Excellent,510.85,1,20
+2023-09-22,09:30,Ortigas,Takeout,Maya,Breakfast,Faye Mendoza,New,Good,2405.79,5,20
+2023-04-08,10:30,Makati,Dine-In,Debit Card,Snacks,Joy Villanueva,Regular,Good,439.76,2,0
+2023-02-13,16:30,Makati,Dine-In,Credit Card,Drinks,Ben Santos,VIP,Good,1083.39,5,20
+2023-05-04,10:30,Quezon City,Dine-In,Maya,Snacks,Ivan Ramos,VIP,Good,286.55,5,0
+2023-07-28,21:15,BGC,Dine-In,Debit Card,Snacks,Faye Mendoza,Regular,Excellent,2492.44,2,15
+2023-09-08,17:15,Ortigas,Dine-In,Debit Card,Dinner,Gab Flores,Regular,Excellent,1295.31,5,5
+2023-10-12,13:30,Makati,Takeout,Credit Card,Drinks,Eli Torres,New,Average,1520.83,4,10
+2023-05-04,11:00,Makati,Delivery,Credit Card,Lunch,Ivan Ramos,New,Good,242.33,1,15
+2023-12-20,15:15,Pasig,Dine-In,GCash,Lunch,Ana Reyes,New,Good,1894.9,3,0
+2023-09-01,17:45,Pasig,Dine-In,Maya,Drinks,Eli Torres,VIP,Poor,587.97,1,0
+2023-11-27,15:45,Alabang,Takeout,Maya,Lunch,Joy Villanueva,VIP,Excellent,2253.29,5,5
+2023-12-31,07:30,Makati,Takeout,Credit Card,Drinks,Faye Mendoza,VIP,Average,576.44,4,0
+2023-09-09,17:45,Quezon City,Delivery,Debit Card,Lunch,Gab Flores,VIP,Poor,541.46,7,10
+2023-08-18,19:30,Mandaluyong,Takeout,Credit Card,Dinner,Diana Lim,New,Average,168.45,5,20
+2023-01-09,18:45,Mandaluyong,Delivery,Debit Card,Lunch,Ana Reyes,VIP,Average,1222.4,4,0
+2023-02-17,13:15,Ortigas,Dine-In,Debit Card,Snacks,Hana Garcia,VIP,Excellent,1446.92,2,10
+2023-05-31,11:45,Makati,Dine-In,Credit Card,Drinks,Joy Villanueva,VIP,Excellent,239.01,4,15
+2023-04-24,09:45,Makati,Delivery,Cash,Breakfast,Diana Lim,VIP,Good,1956.78,2,0
+2023-07-27,10:15,Alabang,Takeout,Maya,Breakfast,Carlo Cruz,Regular,Excellent,1176.96,8,15
+2023-12-21,11:15,Makati,Delivery,Debit Card,Drinks,Gab Flores,New,Excellent,1349.02,3,5
+2023-05-05,19:45,Quezon City,Takeout,Debit Card,Dinner,Ben Santos,New,Average,1146.65,9,5
+2023-06-06,21:00,Pasig,Dine-In,Cash,Lunch,Hana Garcia,VIP,Excellent,1049.85,4,0
+2023-12-06,15:45,Makati,Takeout,GCash,Dinner,Faye Mendoza,Regular,Poor,1434.33,6,0
+2023-10-25,13:15,Makati,Delivery,Cash,Breakfast,Gab Flores,New,Average,455.68,5,0
+2023-07-08,13:15,Alabang,Delivery,Cash,Drinks,Eli Torres,New,Average,520.27,1,5
+2023-08-31,11:15,BGC,Dine-In,Debit Card,Drinks,Ivan Ramos,VIP,Average,2165.52,9,5
+2023-10-11,12:00,Alabang,Takeout,Maya,Dinner,Eli Torres,VIP,Average,2369.6,1,20
+2023-09-29,21:45,Alabang,Takeout,Cash,Dinner,Eli Torres,New,Average,983.41,8,0
+2023-06-26,20:30,Quezon City,Takeout,GCash,Lunch,Carlo Cruz,New,Good,735.2,9,20
+2023-08-06,08:15,Ortigas,Dine-In,Credit Card,Snacks,Ana Reyes,Regular,Excellent,1638.48,9,20
+2023-10-09,07:30,Makati,Takeout,Cash,Snacks,Ben Santos,New,Average,1069.14,1,0
+2023-06-19,13:00,Alabang,Delivery,Cash,Lunch,Hana Garcia,New,Average,141.43,2,0
+2023-06-30,20:00,Alabang,Takeout,GCash,Snacks,Ana Reyes,VIP,Good,457.89,1,0
+2023-12-26,10:15,BGC,Dine-In,Maya,Breakfast,Gab Flores,New,Excellent,1812.65,2,0
+2023-08-21,14:15,Alabang,Takeout,Cash,Snacks,Eli Torres,VIP,Good,1674.6,8,15
+2023-05-19,20:30,Mandaluyong,Takeout,Cash,Lunch,Carlo Cruz,New,Excellent,145.57,5,5
+2023-06-06,11:00,Ortigas,Delivery,Maya,Snacks,Gab Flores,New,Poor,617.17,7,5
+2023-05-09,10:15,Makati,Takeout,GCash,Drinks,Ivan Ramos,New,Poor,639.2,2,0
+2023-04-29,18:00,Makati,Delivery,Cash,Dinner,Ben Santos,Regular,Excellent,1705.98,8,20
+2023-03-03,18:45,BGC,Delivery,Maya,Breakfast,Hana Garcia,VIP,Good,127.7,6,0
+2023-04-09,21:15,Quezon City,Dine-In,Cash,Drinks,Ivan Ramos,Regular,Excellent,331.94,8,5
+2023-06-11,18:15,Makati,Delivery,Credit Card,Drinks,Carlo Cruz,New,Good,2015.8,1,10
+2023-03-03,13:15,Mandaluyong,Delivery,Debit Card,Lunch,Ben Santos,Regular,Excellent,512.08,1,20
+2023-10-02,15:30,Makati,Dine-In,Credit Card,Dinner,Gab Flores,VIP,Good,1659.65,7,5
+2023-12-20,19:30,Mandaluyong,Delivery,Cash,Dinner,Eli Torres,New,Excellent,656.4,8,10
+2023-04-05,13:45,Ortigas,Dine-In,GCash,Breakfast,Eli Torres,Regular,Excellent,320.65,3,0
+2023-04-09,15:30,Ortigas,Takeout,Debit Card,Lunch,Joy Villanueva,Regular,Good,668.48,5,0
+2023-04-21,11:30,Pasig,Dine-In,Credit Card,Breakfast,Eli Torres,VIP,Excellent,1827.89,1,20
+2023-09-05,12:45,Pasig,Delivery,Maya,Snacks,Diana Lim,Regular,Good,2150.79,7,5
+2023-05-22,14:00,Mandaluyong,Dine-In,GCash,Drinks,Eli Torres,VIP,Excellent,2089.13,5,0
+2023-10-29,19:45,Quezon City,Delivery,Credit Card,Breakfast,Diana Lim,New,Good,1041.18,8,10
+2023-09-26,19:30,Makati,Takeout,Maya,Drinks,Faye Mendoza,New,Average,1696.77,8,0
+2023-11-02,21:15,Alabang,Dine-In,Cash,Lunch,Diana Lim,Regular,Average,576.06,9,5
+2023-05-25,12:30,Makati,Takeout,Maya,Snacks,Ben Santos,New,Average,789.42,7,0
+2023-02-21,13:00,Pasig,Delivery,Credit Card,Lunch,Ivan Ramos,New,Poor,2249.13,1,5
+2023-04-10,16:15,Alabang,Delivery,Credit Card,Snacks,Ben Santos,Regular,Excellent,111.46,3,0
+2023-06-01,18:15,Mandaluyong,Takeout,Cash,Snacks,Ivan Ramos,New,Excellent,286.93,8,0
+2023-04-27,07:30,Alabang,Dine-In,Maya,Drinks,Joy Villanueva,Regular,Good,583.08,3,20
+2023-07-04,15:45,Makati,Dine-In,Maya,Lunch,Faye Mendoza,VIP,Average,144.21,8,20
+2023-04-02,11:15,Makati,Delivery,Cash,Lunch,Ivan Ramos,VIP,Poor,519.07,1,0
+2023-06-04,10:30,Quezon City,Takeout,Maya,Breakfast,Ivan Ramos,VIP,Excellent,1490.96,5,15
+2023-01-08,10:45,BGC,Takeout,Cash,Lunch,Carlo Cruz,Regular,Excellent,1099.85,4,0
+2023-12-29,16:15,Alabang,Dine-In,GCash,Breakfast,Ana Reyes,Regular,Excellent,2240.27,5,0
+2023-10-01,14:30,Pasig,Dine-In,Credit Card,Dinner,Ana Reyes,New,Average,2058.21,8,0
+2023-03-06,11:45,Pasig,Dine-In,GCash,Dinner,Carlo Cruz,New,Good,907.2,4,15
+2023-05-21,18:45,BGC,Takeout,Debit Card,Dinner,Eli Torres,New,Excellent,707.8,4,10
+2023-01-24,14:15,Makati,Dine-In,Debit Card,Lunch,Carlo Cruz,New,Good,998.86,3,0
+2023-01-28,18:30,Quezon City,Dine-In,Debit Card,Lunch,Ivan Ramos,New,Good,1508.51,7,5
+2023-10-11,09:15,Quezon City,Delivery,Cash,Breakfast,Ivan Ramos,Regular,Average,728.71,3,5
+2023-05-30,18:45,Pasig,Dine-In,Maya,Snacks,Carlo Cruz,Regular,Excellent,1590.44,3,15
+2023-12-24,09:00,Quezon City,Dine-In,GCash,Breakfast,Carlo Cruz,VIP,Average,1070.78,5,0
+2023-03-06,15:00,Ortigas,Takeout,GCash,Dinner,Eli Torres,VIP,Good,1415.95,5,20
+2023-11-23,20:00,BGC,Takeout,GCash,Breakfast,Ben Santos,VIP,Average,1135.43,6,5
+2023-09-09,20:00,Makati,Delivery,GCash,Snacks,Faye Mendoza,VIP,Average,792.61,8,0
+2023-02-22,19:00,Ortigas,Dine-In,Debit Card,Lunch,Gab Flores,Regular,Excellent,2375.26,6,10
+2023-01-07,13:15,BGC,Delivery,GCash,Breakfast,Ivan Ramos,Regular,Excellent,1927.93,1,0
+2023-10-21,20:15,Mandaluyong,Takeout,Maya,Dinner,Faye Mendoza,Regular,Good,419.07,8,10
+2023-05-26,08:15,Alabang,Delivery,Debit Card,Dinner,Carlo Cruz,New,Excellent,2181.69,8,15
+2023-08-29,07:15,Pasig,Takeout,GCash,Lunch,Eli Torres,New,Average,1259.58,9,0
+2023-09-03,15:45,Quezon City,Delivery,Cash,Breakfast,Diana Lim,VIP,Good,2244.82,9,0
+2023-08-14,12:00,Mandaluyong,Delivery,Credit Card,Snacks,Eli Torres,New,Average,2015.65,2,0
+2023-06-24,16:45,Quezon City,Dine-In,Credit Card,Lunch,Hana Garcia,Regular,Excellent,1109.02,2,10
+2023-04-05,17:45,Ortigas,Delivery,Credit Card,Breakfast,Hana Garcia,VIP,Excellent,134.38,3,5
+2023-01-27,07:00,Makati,Dine-In,Debit Card,Drinks,Faye Mendoza,VIP,Good,730.2,1,0
+2023-05-10,15:45,Makati,Dine-In,GCash,Dinner,Ana Reyes,New,Excellent,1390.75,4,0
+2023-09-02,07:00,Makati,Dine-In,Debit Card,Snacks,Hana Garcia,VIP,Good,1613.02,4,15
+2023-02-28,15:30,Quezon City,Dine-In,Maya,Snacks,Hana Garcia,New,Average,704.09,9,15
+2023-02-03,15:30,Mandaluyong,Delivery,Cash,Snacks,Ben Santos,New,Good,417.24,9,0
+2023-07-25,07:45,Makati,Takeout,Cash,Dinner,Diana Lim,VIP,Average,2100.53,9,0
+2023-09-09,19:15,Mandaluyong,Takeout,Credit Card,Breakfast,Ben Santos,New,Excellent,2462.25,7,0
+2023-02-07,08:00,Quezon City,Takeout,Credit Card,Lunch,Diana Lim,New,Excellent,1352.17,2,0
+2023-10-23,15:15,Ortigas,Delivery,Credit Card,Breakfast,Joy Villanueva,New,Poor,495.46,5,0
+2023-11-19,10:15,Mandaluyong,Dine-In,GCash,Lunch,Gab Flores,New,Poor,738.98,4,15
+2023-12-18,16:30,Ortigas,Takeout,Maya,Snacks,Ivan Ramos,VIP,Good,124.51,8,0
+2023-01-28,20:30,Quezon City,Delivery,Maya,Breakfast,Hana Garcia,Regular,Poor,2292.6,2,10
+2023-03-19,11:45,Quezon City,Dine-In,Maya,Snacks,Ivan Ramos,Regular,Good,364.96,6,20
+2023-03-18,08:30,Pasig,Takeout,Maya,Drinks,Hana Garcia,New,Excellent,1475.17,5,10
+2023-10-16,13:45,Quezon City,Dine-In,Credit Card,Snacks,Ben Santos,New,Excellent,743.21,2,15
+2023-06-05,16:15,Quezon City,Takeout,Cash,Snacks,Gab Flores,New,Poor,1421.11,1,0
+2023-02-13,18:15,BGC,Takeout,Credit Card,Lunch,Ben Santos,Regular,Excellent,1656.44,8,10
+2023-05-08,11:00,Makati,Takeout,Maya,Drinks,Ben Santos,New,Good,2087.98,2,0
+2023-03-02,17:00,Pasig,Dine-In,Credit Card,Snacks,Diana Lim,VIP,Good,579.54,7,10
+2023-10-13,08:45,Alabang,Delivery,Maya,Snacks,Ana Reyes,VIP,Good,106.61,9,10
+2023-08-02,13:45,Pasig,Dine-In,Debit Card,Drinks,Eli Torres,VIP,Good,411.26,9,0
+2023-11-07,15:45,Pasig,Takeout,Cash,Drinks,Faye Mendoza,Regular,Excellent,2258.05,8,5
+2023-11-02,07:00,Alabang,Dine-In,Debit Card,Breakfast,Ivan Ramos,New,Excellent,2194.81,9,10
+2023-11-13,18:15,BGC,Delivery,GCash,Lunch,Joy Villanueva,New,Good,1525.74,2,0
+2023-04-26,08:45,Ortigas,Dine-In,Credit Card,Drinks,Hana Garcia,New,Good,1533.25,6,20
+2023-09-25,20:45,Quezon City,Delivery,GCash,Drinks,Ben Santos,Regular,Good,1689.39,4,15
+2023-07-14,17:30,Makati,Delivery,Credit Card,Dinner,Ana Reyes,Regular,Good,504.4,4,5
+2023-08-19,16:00,Mandaluyong,Dine-In,Debit Card,Drinks,Ben Santos,Regular,Excellent,2292.88,5,0
+2023-08-15,21:00,Alabang,Takeout,Maya,Lunch,Gab Flores,Regular,Average,1093.42,3,5
+2023-06-02,10:15,Ortigas,Delivery,Maya,Snacks,Diana Lim,VIP,Good,1007.2,1,0
+2023-10-29,21:45,Alabang,Dine-In,Credit Card,Snacks,Joy Villanueva,Regular,Excellent,1335.78,8,0
+2023-08-08,11:00,Quezon City,Delivery,Maya,Snacks,Eli Torres,Regular,Good,193.66,5,10
+2023-06-06,21:00,BGC,Takeout,Debit Card,Snacks,Gab Flores,Regular,Average,482.41,3,10
+2023-10-19,17:30,Alabang,Dine-In,Maya,Dinner,Carlo Cruz,New,Average,1866.04,7,0
+2023-11-14,21:00,Quezon City,Dine-In,Debit Card,Drinks,Joy Villanueva,New,Excellent,280.37,7,20
+2023-01-31,09:30,Quezon City,Dine-In,GCash,Snacks,Ben Santos,New,Good,1539.63,1,15
+2023-11-09,07:15,BGC,Takeout,Debit Card,Breakfast,Gab Flores,VIP,Excellent,673.74,9,5
+2023-02-20,16:15,Pasig,Delivery,Cash,Snacks,Eli Torres,VIP,Excellent,1022.1,2,0
+2023-04-17,19:45,Pasig,Dine-In,Cash,Drinks,Ana Reyes,Regular,Good,778.64,5,10
+2023-11-17,21:00,Makati,Delivery,Cash,Snacks,Ana Reyes,New,Good,940.73,5,15
+2023-04-19,11:15,Makati,Delivery,Credit Card,Dinner,Ivan Ramos,VIP,Average,1820.09,8,5
+2023-05-16,16:15,Pasig,Takeout,Credit Card,Lunch,Eli Torres,New,Excellent,799.03,8,10
+2023-12-05,16:45,Ortigas,Dine-In,Credit Card,Lunch,Ana Reyes,VIP,Excellent,1450.7,7,10
+2023-02-11,17:30,Mandaluyong,Delivery,Debit Card,Drinks,Gab Flores,VIP,Good,1232.04,7,0
+2023-03-22,13:15,Quezon City,Dine-In,Credit Card,Lunch,Ivan Ramos,Regular,Excellent,1686.08,6,0
+2023-05-03,19:00,Mandaluyong,Dine-In,GCash,Lunch,Ana Reyes,Regular,Excellent,2347.13,6,10
+2023-03-30,15:30,Quezon City,Takeout,Cash,Breakfast,Joy Villanueva,VIP,Excellent,1852.82,9,0
+2023-10-10,07:00,Pasig,Dine-In,Debit Card,Drinks,Diana Lim,Regular,Good,600.16,6,10
+2023-02-08,13:15,Makati,Dine-In,Cash,Drinks,Carlo Cruz,VIP,Excellent,155.46,2,15
+2023-03-22,20:00,Ortigas,Delivery,Credit Card,Lunch,Eli Torres,VIP,Good,714.68,2,10
+2023-01-02,12:45,Makati,Takeout,Debit Card,Lunch,Gab Flores,New,Excellent,1520.09,5,0
+2023-07-29,19:30,Mandaluyong,Dine-In,Maya,Lunch,Hana Garcia,Regular,Excellent,204.45,4,20
+2023-08-19,07:30,Makati,Delivery,GCash,Dinner,Ben Santos,Regular,Good,1281.21,2,0
+2023-12-19,19:45,Pasig,Takeout,Credit Card,Snacks,Gab Flores,Regular,Excellent,1524.36,3,0
+2023-11-01,14:15,Ortigas,Takeout,Credit Card,Dinner,Ana Reyes,New,Good,888.87,7,0
+2023-08-29,12:45,Mandaluyong,Delivery,GCash,Drinks,Gab Flores,New,Excellent,1945.61,8,0
+2023-05-30,13:15,Ortigas,Delivery,GCash,Breakfast,Hana Garcia,New,Good,337.97,6,10
+2023-01-17,17:45,Quezon City,Delivery,Maya,Snacks,Ben Santos,Regular,Excellent,261.83,5,0
+2023-04-29,08:30,Makati,Delivery,Credit Card,Breakfast,Ivan Ramos,Regular,Excellent,1842.22,1,0
+2023-05-28,19:15,Ortigas,Delivery,Credit Card,Drinks,Ana Reyes,Regular,Good,1279.09,8,0
+2023-12-28,18:00,BGC,Dine-In,Cash,Drinks,Faye Mendoza,New,Poor,1745.93,3,10
+2023-05-25,08:30,Makati,Dine-In,Debit Card,Breakfast,Ana Reyes,New,Excellent,1132.28,6,15
+2023-12-26,09:45,Quezon City,Takeout,Debit Card,Breakfast,Carlo Cruz,VIP,Good,676.29,3,20
+2023-08-21,18:15,Ortigas,Dine-In,Cash,Breakfast,Faye Mendoza,New,Good,2062.23,7,5
+2023-02-06,18:45,Mandaluyong,Dine-In,Debit Card,Drinks,Carlo Cruz,VIP,Good,2014.59,7,10
+2023-12-18,12:30,Quezon City,Dine-In,GCash,Lunch,Hana Garcia,Regular,Average,1761.17,9,5
+2023-04-30,08:00,BGC,Delivery,Debit Card,Breakfast,Eli Torres,New,Excellent,738.59,5,0
+2023-05-16,07:30,Ortigas,Takeout,Debit Card,Snacks,Ben Santos,Regular,Poor,1508.36,8,20
+2023-11-17,14:30,Alabang,Takeout,Cash,Drinks,Diana Lim,Regular,Excellent,953.56,8,5
+2023-10-29,19:30,Alabang,Takeout,Maya,Dinner,Ivan Ramos,Regular,Excellent,301.63,1,0
+2023-12-05,08:15,Pasig,Takeout,Debit Card,Dinner,Diana Lim,Regular,Average,2299.9,5,0
+2023-04-12,08:15,Makati,Dine-In,Debit Card,Snacks,Joy Villanueva,New,Good,411.1,3,5
+2023-08-06,13:45,Mandaluyong,Dine-In,Maya,Lunch,Joy Villanueva,Regular,Good,2379.57,1,20
+2023-02-28,15:45,Pasig,Delivery,Cash,Breakfast,Hana Garcia,VIP,Good,1159.33,4,10
